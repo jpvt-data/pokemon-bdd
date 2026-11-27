@@ -1,0 +1,83 @@
+{
+  "tcgdex": {
+    "base": "https://api.tcgdex.net/v2",
+    "serie": "tcgp",
+    "delai_s": 0.15
+  },
+  "flibustier": {
+    "base": "https://raw.githubusercontent.com/flibustier/pokemon-tcg-pocket-database/main/dist",
+    "codes": {
+      "PROMO-A": "P-A",
+      "PROMO-B": "P-B",
+      "PROMO-C": "P-C"
+    },
+    "boosters_fr": {
+      "First Partners": "Premiers Partenaires",
+      "Team Rocket": "Team Rocket"
+    }
+  },
+  "pokeapi": {
+    "especes": "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/pokemon_species_names.csv"
+  },
+  "extensions_fr": {
+    "_aide": "Code d'extension → nom français officiel, quand celui de flibustier diffère du jeu.",
+    "A3": "Gardiens Astraux"
+  },
+  "reference_fr": "data/reference/cards_pocket_fr_2026-07.csv",
+  "noms_manuels": "config/noms_fr.json",
+  "images": {
+    "dossier": "G:\\Drive partagés\\Prismora - Drive Principal\\05_Projets\\pokemon-bdd\\images",
+    "qualite": "low",
+    "format": "webp",
+    "delai_s": 0.1,
+    "max_par_passage": 5000,
+    "secours": {
+      "source": "Limitless : images anglaises des cartes que TCGdex n'a pas encore",
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/{code}/{code}_{num:03d}_EN_SM.webp",
+      "codes": {},
+      "delai_s": 0.1
+    },
+    "pokepedia": {
+      "source": "Poképédia : scans français (png 245 px) des cartes qu'aucune autre source n'a encore, ex. SP1 Premiers Partenaires",
+      "api": "https://www.pokepedia.fr/api.php",
+      "categorie": "Catégorie:Scan de carte de {nom}",
+      "largeur": 245,
+      "delai_s": 0.5,
+      "speciales": {
+        "SP1-n1": "Mew vert",
+        "SP1-n2": "Mew rouge",
+        "SP1-n3": "Mew bleu"
+      }
+    }
+  },
+  "logos": {
+    "source": "Poképédia : logos français des extensions (png, 480 px de large au plus)",
+    "api": "https://www.pokepedia.fr/api.php",
+    "categorie": "Catégorie:Logo d'extension du JCC Pokémon Pocket",
+    "fichier": "Logo {nom} JCCP.png",
+    "largeur": 480,
+    "delai_s": 0.5
+  },
+  "limitless": {
+    "base": "https://play.limitlesstcg.com/api",
+    "jeu": "POCKET",
+    "formats": [],
+    "jours": 14,
+    "min_joueurs": 16,
+    "max_tournois": 120,
+    "max_archetypes": 60,
+    "pages_max": 30,
+    "delai_s": 0.3,
+    "alias_sets": {
+      "PROMO-A": "P-A",
+      "PROMO-B": "P-B",
+      "PROMO-C": "P-C",
+      "PA": "P-A",
+      "PB": "P-B",
+      "PC": "P-C"
+    }
+  },
+  "export": {
+    "fichier": "data/gold/carnet_import.json"
+  }
+}

@@ -1,24 +1,18 @@
-# Credentials
+# Secrets : jamais sur GitHub
+.env
 config/service_account.json
 
-# Images scrapées — copyright
-assets/images/
+# Données générées par le pipeline (cache des API, exports, journaux, images)
+data/
 
-# Données brutes lourdes
-data/raw/
-
-# Logs papermill
-data/logs/
+# Ancien pipeline rangé par nettoyage.py
+_archive/
 
 # Python
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# Fichiers Google Sheets locaux
+# Windows / Google Drive
+desktop.ini
 *.gsheet
-
-#csv
-data/processed/*.csv
-
-*.txt
