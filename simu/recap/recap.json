@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-11-29T15:29:11",
- "matchups_faits": 266,
+ "genere_le": "2026-11-29T15:54:14",
+ "matchups_faits": 271,
  "nb_meta": 21,
  "nb_libre": 16,
  "noms_adv": {
@@ -286,11 +286,11 @@
   {
    "id": "chochodile__mega_y_entei_blue",
    "nom": "Chochodile · Mega y entei blue",
-   "meta": 47.9,
-   "meta_n": 7,
+   "meta": 47.0,
+   "meta_n": 12,
    "libre": null,
    "libre_n": 0,
-   "brut": 46.7,
+   "brut": 46.1,
    "contre": {
     "dracaufeu_entei": 59.4,
     "suicune_glaivodo": 26.6,
@@ -298,7 +298,12 @@
     "noctali_trioxhydre": 42.6,
     "apireine_caratroc": 61.8,
     "lucario_lucario": 44.8,
-    "altaria_amphinobi": 44.6
+    "altaria_amphinobi": 44.6,
+    "altaria_mentali": 48.6,
+    "l_magnezone_miraidon_ex": 39.0,
+    "megaamphinobi_amphinobiex": 33.6,
+    "giratina_draco": 64.4,
+    "elecsprint_iguolta": 40.4
    }
   },
   {
