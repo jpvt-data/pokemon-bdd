@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-11-29T22:37:02",
- "matchups_faits": 354,
+ "genere_le": "2026-11-29T23:37:01",
+ "matchups_faits": 395,
  "nb_meta": 21,
  "nb_libre": 16,
  "noms_adv": {
@@ -43,6 +43,54 @@
   "l_indeedee_ex": "Wimessir-ex (contrôle)"
  },
  "mes_listes": [
+  {
+   "id": "chochodile__choco_serena_casque",
+   "nom": "Chochodile · Choco serena casque",
+   "meta": 59.3,
+   "meta_n": 21,
+   "libre": 67.4,
+   "libre_n": 16,
+   "brut": 60.3,
+   "contre": {
+    "dracaufeu_entei": 67.0,
+    "suicune_glaivodo": 46.8,
+    "hoopa_absol": 73.8,
+    "noctali_trioxhydre": 58.4,
+    "apireine_caratroc": 77.8,
+    "lucario_lucario": 52.8,
+    "altaria_amphinobi": 53.4,
+    "altaria_mentali": 57.0,
+    "l_magnezone_miraidon_ex": 57.8,
+    "megaamphinobi_amphinobiex": 48.8,
+    "giratina_draco": 73.4,
+    "elecsprint_iguolta": 49.4,
+    "amphinobiex_megaamphinobi": 48.4,
+    "mewtwo_mew": 46.2,
+    "trioxhydre_absol": 54.8,
+    "jungko_amphinobi": 63.6,
+    "l_mega_mewtwo_x_ex_mega_diancie_ex": 42.2,
+    "megaamphinobi_suicune": 49.2,
+    "pikachu_pohmarmotte": 75.2,
+    "l_mega_skarmory_ex_mantyke": 47.4,
+    "l_fuecoco_ex_charizard": 54.4,
+    "l_pidgeot_umbreon": 73.8,
+    "l_gengar_darkrai": 68.4,
+    "noctali_absol": 54.6,
+    "l_galvantula_pawmot": 96.0,
+    "l_entei_ex_charizard": 65.8,
+    "l_flygon_ex": 77.4,
+    "l_ho_oh_ex_charizard": 72.6,
+    "l_lopunny_raboot": 59.4,
+    "l_mega_charizard_x_ex_entei_ex": 54.4,
+    "l_mega_dragonite_ex_dragonite": 72.4,
+    "l_mega_sableye_ex_darkrai_ex": 49.6,
+    "l_mega_tyranitar_ex": 77.6,
+    "l_mega_tyranitar_ex_chingling": 69.0,
+    "noctaliex_noctali": 71.4,
+    "l_indeedee_ex": 22.6,
+    "noctali_tenefix": 49.8
+   }
+  },
   {
    "id": "chochodile__choco_serena",
    "nom": "Chochodile · Choco serena",
@@ -480,9 +528,9 @@
    "nom": "Mewtwo mew · Deck de base",
    "meta": 30.3,
    "meta_n": 21,
-   "libre": null,
-   "libre_n": 0,
-   "brut": 30.1,
+   "libre": 47.9,
+   "libre_n": 4,
+   "brut": 33.4,
    "contre": {
     "dracaufeu_entei": 31.6,
     "suicune_glaivodo": 35.2,
@@ -504,7 +552,11 @@
     "megaamphinobi_suicune": 24.2,
     "pikachu_pohmarmotte": 50.0,
     "l_mega_skarmory_ex_mantyke": 15.6,
-    "l_fuecoco_ex_charizard": 28.8
+    "l_fuecoco_ex_charizard": 28.8,
+    "l_pidgeot_umbreon": 50.2,
+    "l_gengar_darkrai": 39.8,
+    "noctali_absol": 17.4,
+    "l_galvantula_pawmot": 95.6
    }
   }
  ],

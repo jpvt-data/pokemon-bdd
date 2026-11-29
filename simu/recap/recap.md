@@ -1,11 +1,12 @@
-# Récap simulations — 2026-11-29T22:37:02
+# Récap simulations — 2026-11-29T23:37:01
 
-354 matchups faits. 500 parties par matchup (±4 points).
+395 matchups faits. 500 parties par matchup (±4 points).
 
 ## Mes listes
 
 | Deck | Méta | Libre | Brut | Fait | Limitless |
 |---|---|---|---|---|---|
+| Chochodile · Choco serena casque | 59.3 | 67.4 | 60.3 | 21/21 méta · 16/16 libre | — |
 | Chochodile · Choco serena | 56.5 | 64.1 | 57.3 | 21/21 méta · 16/16 libre | — |
 | Amphinobi · Deck de base | 56.2 | 59.0 | 54.3 | 21/21 méta · 16/16 libre | — |
 | Chochodile · Provocation de blue | 53.0 | 59.3 | 53.5 | 21/21 méta · 16/16 libre | — |
@@ -15,7 +16,7 @@
 | Chochodile · Mega y entei blue | 46.3 | 54.5 | 47.6 | 21/21 méta · 16/16 libre | — |
 | Chochodile · Mega y 2 choco | 44.6 | 53.8 | 46.5 | 21/21 méta · 16/16 libre | — |
 | Altaria mentali · Rondoudou | 40.3 | 49.3 | 43.2 | 21/21 méta · 16/16 libre | — |
-| Mewtwo mew · Deck de base | 30.3 | — | 30.1 | 21/21 méta · 0/16 libre | — |
+| Mewtwo mew · Deck de base | 30.3 | 47.9 | 33.4 | 21/21 méta · 4/16 libre | — |
 
 ## Tournoi de la méta
 
