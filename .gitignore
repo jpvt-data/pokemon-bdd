@@ -5,6 +5,9 @@ config/service_account.json
 # Données générées par le pipeline (cache des API, exports, journaux, images)
 data/
 
+# Résultats du simulateur (régénérés chaque semaine)
+simu/resultats/
+
 # Ancien pipeline rangé par nettoyage.py
 _archive/
 

@@ -1,0 +1,14 @@
+Energy: Lightning
+1 Sabrina A1 225
+1 Cyrus A2 150
+1 Copycat B1 225
+2 Helioptile B1a 028
+2 Clemont's Backpack B1a 066
+2 Clemont B1a 068
+1 Training Area B2 153
+2 Mega Manectric ex B2b 027
+1 Elegant Cape B3b 065
+2 Heliolisk B4 061
+2 Poké Ball P-A 005
+2 Professor's Research P-A 007
+1 Electrike P-B 043

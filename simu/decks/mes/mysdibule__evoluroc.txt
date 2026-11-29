@@ -1,0 +1,16 @@
+Energy: Metal
+1 Sabrina A1 225
+1 Cyrus A2 150
+2 Pokémon Center Lady A2b 070
+1 Repel A3a 064
+1 Copycat B1 225
+2 Lucky Ice Pop B2 145
+2 Metal Core Barrier B2 148
+1 Mega Mawile ex B2 188
+1 Field Blower B3 147
+1 Kid's Room B3b 069
+2 Super Potion C1 120
+1 Eviolite C1 123
+1 Serena's Choice C1 127
+1 Poké Mart Guy C1 129
+2 Professor's Research P-A 007

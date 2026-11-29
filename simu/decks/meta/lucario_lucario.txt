@@ -1,0 +1,17 @@
+Energy: Fighting
+1 Hitmonlee A1 154
+1 Lucario A2 092
+1 Cyrus A2 150
+1 Copycat B1 225
+1 Lucky Ice Pop B2 145
+1 Protective Poncho B2 147
+1 Bonsly B3 078
+2 Riolu B3 079
+2 Mega Lucario ex B3 081
+1 Field Blower B3 147
+1 Korrina B3 149
+1 Arena of Antiquity B3 154
+1 Serena's Choice C1 127
+1 X Speed P-A 002
+2 Poké Ball P-A 005
+2 Professor's Research P-A 007
