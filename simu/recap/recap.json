@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-11-29T17:37:01",
- "matchups_faits": 313,
+ "genere_le": "2026-11-29T18:37:01",
+ "matchups_faits": 336,
  "nb_meta": 21,
  "nb_libre": 16,
  "noms_adv": {
@@ -142,11 +142,11 @@
   {
    "id": "chochodile__provocation_de_blue",
    "nom": "Chochodile · Provocation de blue",
-   "meta": 52.9,
-   "meta_n": 17,
-   "libre": null,
-   "libre_n": 0,
-   "brut": 50.7,
+   "meta": 53.1,
+   "meta_n": 21,
+   "libre": 57.7,
+   "libre_n": 16,
+   "brut": 53.0,
    "contre": {
     "dracaufeu_entei": 66.8,
     "suicune_glaivodo": 33.2,
@@ -164,7 +164,27 @@
     "mewtwo_mew": 49.8,
     "trioxhydre_absol": 43.4,
     "jungko_amphinobi": 52.8,
-    "l_mega_mewtwo_x_ex_mega_diancie_ex": 37.8
+    "l_mega_mewtwo_x_ex_mega_diancie_ex": 37.8,
+    "megaamphinobi_suicune": 52.0,
+    "pikachu_pohmarmotte": 68.4,
+    "l_mega_skarmory_ex_mantyke": 44.4,
+    "l_fuecoco_ex_charizard": 44.2,
+    "l_pidgeot_umbreon": 57.6,
+    "l_gengar_darkrai": 60.2,
+    "noctali_absol": 44.6,
+    "l_galvantula_pawmot": 79.2,
+    "l_entei_ex_charizard": 64.0,
+    "l_flygon_ex": 66.8,
+    "l_ho_oh_ex_charizard": 64.6,
+    "l_lopunny_raboot": 47.6,
+    "l_mega_charizard_x_ex_entei_ex": 49.2,
+    "l_mega_dragonite_ex_dragonite": 80.2,
+    "l_mega_sableye_ex_darkrai_ex": 36.0,
+    "l_mega_tyranitar_ex": 73.6,
+    "l_mega_tyranitar_ex_chingling": 66.2,
+    "noctaliex_noctali": 51.6,
+    "l_indeedee_ex": 22.8,
+    "noctali_tenefix": 25.2
    }
   },
   {
@@ -453,6 +473,20 @@
     "noctaliex_noctali": 45.0,
     "noctali_tenefix": 26.4,
     "l_indeedee_ex": 24.8
+   }
+  },
+  {
+   "id": "mewtwo_mew__deck_de_base",
+   "nom": "Mewtwo mew · Deck de base",
+   "meta": 29.3,
+   "meta_n": 3,
+   "libre": null,
+   "libre_n": 0,
+   "brut": 28.4,
+   "contre": {
+    "dracaufeu_entei": 32.0,
+    "suicune_glaivodo": 32.6,
+    "hoopa_absol": 20.6
    }
   }
  ],
