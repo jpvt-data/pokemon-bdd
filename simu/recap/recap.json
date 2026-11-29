@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-11-29T15:54:14",
- "matchups_faits": 271,
+ "genere_le": "2026-11-29T16:37:01",
+ "matchups_faits": 287,
  "nb_meta": 21,
  "nb_libre": 16,
  "noms_adv": {
@@ -286,11 +286,11 @@
   {
    "id": "chochodile__mega_y_entei_blue",
    "nom": "Chochodile · Mega y entei blue",
-   "meta": 47.0,
-   "meta_n": 12,
-   "libre": null,
-   "libre_n": 0,
-   "brut": 46.1,
+   "meta": 46.3,
+   "meta_n": 21,
+   "libre": 59.0,
+   "libre_n": 7,
+   "brut": 48.2,
    "contre": {
     "dracaufeu_entei": 59.4,
     "suicune_glaivodo": 26.6,
@@ -303,7 +303,23 @@
     "l_magnezone_miraidon_ex": 39.0,
     "megaamphinobi_amphinobiex": 33.6,
     "giratina_draco": 64.4,
-    "elecsprint_iguolta": 40.4
+    "elecsprint_iguolta": 40.4,
+    "amphinobiex_megaamphinobi": 35.0,
+    "mewtwo_mew": 44.4,
+    "trioxhydre_absol": 47.0,
+    "jungko_amphinobi": 50.0,
+    "l_mega_mewtwo_x_ex_mega_diancie_ex": 42.8,
+    "megaamphinobi_suicune": 34.4,
+    "pikachu_pohmarmotte": 58.2,
+    "l_mega_skarmory_ex_mantyke": 38.6,
+    "l_fuecoco_ex_charizard": 26.0,
+    "l_pidgeot_umbreon": 59.2,
+    "l_gengar_darkrai": 53.8,
+    "noctali_absol": 47.0,
+    "l_galvantula_pawmot": 80.8,
+    "l_entei_ex_charizard": 50.2,
+    "l_flygon_ex": 66.6,
+    "l_ho_oh_ex_charizard": 61.8
    }
   },
   {
