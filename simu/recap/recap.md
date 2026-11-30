@@ -1,12 +1,13 @@
-# Récap simulations — 2026-11-30T18:17:05
+# Récap simulations — 2026-11-30T18:37:02
 
-1070 matchups faits. 500 parties par matchup (±4 points).
+1074 matchups faits. 500 parties par matchup (±4 points).
 
 ## Mes listes
 
 | Deck | Méta | Libre | Brut | Fait | Limitless |
 |---|---|---|---|---|---|
 | Wimessir · Controle | 71.6 | 67.2 | 67.0 | 21/21 méta · 16/16 libre | — |
+| Wimessir · Controle lippoutou | 63.0 | — | 56.8 | 4/21 méta · 0/16 libre | — |
 | Chochodile · Choco serena casque | 59.3 | 67.4 | 60.3 | 21/21 méta · 16/16 libre | — |
 | Mysdibule · Evoluroc | 58.1 | 58.2 | 56.6 | 21/21 méta · 16/16 libre | — |
 | Chochodile · Choco serena | 56.5 | 64.1 | 57.3 | 21/21 méta · 16/16 libre | — |

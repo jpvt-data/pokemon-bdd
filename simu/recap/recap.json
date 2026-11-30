@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-11-30T18:17:05",
- "matchups_faits": 1070,
+ "genere_le": "2026-11-30T18:37:02",
+ "matchups_faits": 1074,
  "nb_meta": 21,
  "nb_libre": 16,
  "noms_adv": {
@@ -89,6 +89,21 @@
     "noctaliex_noctali": 60.2,
     "l_indeedee_ex": 46.8,
     "noctali_tenefix": 33.8
+   }
+  },
+  {
+   "id": "wimessir__controle_lippoutou",
+   "nom": "Wimessir · Controle lippoutou",
+   "meta": 63.0,
+   "meta_n": 4,
+   "libre": null,
+   "libre_n": 0,
+   "brut": 56.8,
+   "contre": {
+    "dracaufeu_entei": 78.2,
+    "suicune_glaivodo": 92.6,
+    "hoopa_absol": 35.8,
+    "noctali_trioxhydre": 20.6
    }
   },
   {
