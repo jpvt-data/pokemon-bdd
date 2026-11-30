@@ -1,12 +1,12 @@
-# Récap simulations — 2026-11-30T08:37:02
+# Récap simulations — 2026-11-30T14:19:00
 
-623 matchups faits. 500 parties par matchup (±4 points).
+791 matchups faits. 500 parties par matchup (±4 points).
 
 ## Mes listes
 
 | Deck | Méta | Libre | Brut | Fait | Limitless |
 |---|---|---|---|---|---|
-| Wimessir · Controle | 71.6 | 70.1 | 69.2 | 21/21 méta · 10/16 libre | — |
+| Wimessir · Controle | 71.6 | 67.2 | 67.0 | 21/21 méta · 16/16 libre | — |
 | Chochodile · Choco serena casque | 59.3 | 67.4 | 60.3 | 21/21 méta · 16/16 libre | — |
 | Mysdibule · Evoluroc | 58.1 | 58.2 | 56.6 | 21/21 méta · 16/16 libre | — |
 | Chochodile · Choco serena | 56.5 | 64.1 | 57.3 | 21/21 méta · 16/16 libre | — |
@@ -28,3 +28,11 @@
 
 | Deck | Méta | Libre | Brut | Fait | Limitless |
 |---|---|---|---|---|---|
+| Méga-Lucario-ex / Lucario | 58.0 | — | 57.8 | 21/21 méta · 0/16 libre | 50.3 |
+| Suicune-ex / Glaivodo | 50.7 | — | 47.0 | 21/21 méta · 0/16 libre | 51.6 |
+| Noctali / Trioxhydre | 49.9 | — | 49.8 | 21/21 méta · 0/16 libre | 46.9 |
+| Méga-Altaria-ex / Amphinobi | 49.4 | — | 47.6 | 21/21 méta · 0/16 libre | 53.5 |
+| Méga-Dracaufeu Y-ex / Entei-ex | 48.2 | — | 47.0 | 21/21 méta · 0/16 libre | 50.6 |
+| Hoopa-ex / Méga-Absol-ex | 48.0 | — | 47.2 | 21/21 méta · 0/16 libre | 53.5 |
+| Méga-Altaria-ex / Mentali | 44.7 | — | 45.0 | 15/21 méta · 0/16 libre | 54.6 |
+| Apireine-ex / Caratroc-ex | 42.3 | — | 41.3 | 21/21 méta · 0/16 libre | 53.0 |
