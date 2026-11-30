@@ -13,10 +13,14 @@ New-Item -ItemType Directory -Force (Split-Path $verrou) | Out-Null
 # Verrou : il contient le numéro du processus qui simule. Si ce processus tourne encore, on ne fait rien ;
 # sinon (PC éteint ou redémarré en plein passage), le verrou est abandonné et on reprend.
 if (Test-Path $verrou) {
-    $contenu = (Get-Content $verrou -ErrorAction SilentlyContinue | Select-Object -First 1)
-    if ($contenu -match '^\d+$') {
-        if (Get-Process -Id ([int]$contenu) -ErrorAction SilentlyContinue) { exit 0 }
-    } elseif ((Get-Item $verrou).LastWriteTime -gt (Get-Date).AddHours(-24)) { exit 0 }
+    # Verrou valable seulement si son processus tourne encore ET si les résultats ont bougé depuis moins d'1 h
+    # (sinon : PC mis en veille, processus mort ou numéro réattribué -> verrou abandonné, on reprend)
+    $contenu  = (Get-Content $verrou -ErrorAction SilentlyContinue | Select-Object -First 1)
+    $resultat = Join-Path $simu "resultats\simulations.json"
+    $dernier  = (Get-Item $verrou).LastWriteTime
+    if (Test-Path $resultat) { $t = (Get-Item $resultat).LastWriteTime; if ($t -gt $dernier) { $dernier = $t } }
+    $vivant = ($contenu -match '^\d+$') -and [bool](Get-Process -Id ([int]$contenu) -ErrorAction SilentlyContinue)
+    if ($vivant -and $dernier -gt (Get-Date).AddMinutes(-60)) { exit 0 }
     Remove-Item $verrou -Force
 }
 Set-Content -Path $verrou -Value $PID

@@ -1,0 +1,71 @@
+{
+ "_note": "Lien entre les fichiers de simu/decks/mes et les listes du carnet (id liste, id deck). Les decks méta et libre : id carnet = nom du fichier avec - au lieu de _.",
+ "altaria_mentali__rondoudou": [
+  "lmwx7l4abuwft",
+  "altaria-mentali"
+ ],
+ "altaria_mentali__top_deck": [
+  "lmwjrp6wg7z82",
+  "altaria-mentali"
+ ],
+ "amphinobi__deck_de_base": [
+  "lmwkt79qlpubi",
+  "megaamphinobi-amphinobiex"
+ ],
+ "chochodile__chochodile_entei": [
+  "lmwjutffc4n1u",
+  "pmwhlib5ggwb2"
+ ],
+ "chochodile__choco_serena": [
+  "lmwxsdsmfc9fh3",
+  "pmwhlib5ggwb2"
+ ],
+ "chochodile__entei_blue": [
+  "lmwqghgykev0r",
+  "pmwhlib5ggwb2"
+ ],
+ "chochodile__mega_y_2_choco": [
+  "lmwx6tkfwua8f",
+  "pmwhlib5ggwb2"
+ ],
+ "chochodile__mega_y_entei_blue": [
+  "lmws6dw2ae1bj",
+  "pmwhlib5ggwb2"
+ ],
+ "chochodile__provocation_de_blue": [
+  "lmwkpynqp9cm4",
+  "pmwhlib5ggwb2"
+ ],
+ "mewtwo_mew__deck_de_base": [
+  "lmwlyws16np2x",
+  "mewtwo-mew"
+ ],
+ "mysdibule__evoluroc": [
+  "lmwrxmysdib01",
+  "l-mega-mawile-ex"
+ ],
+ "suicune__evoluroc": [
+  "lmwsf8c22959s",
+  "suicune-glaivodo"
+ ],
+ "suicune__ondine": [
+  "lmwsurjlbcwd7",
+  "suicune-glaivodo"
+ ],
+ "suicune__serena": [
+  "lmwujkpc5gz15",
+  "suicune-glaivodo"
+ ],
+ "suicune__serena_poke_ball": [
+  "lmwxera3dvuoy",
+  "suicune-glaivodo"
+ ],
+ "wimessir__controle_lippoutou": [
+  "lmwzf94tilmptq",
+  "pmwzerz6z1bl7"
+ ],
+ "chochodile__choco_serena_casque": [
+  "lmx2cqxl6b459",
+  "pmwhlib5ggwb2"
+ ]
+}

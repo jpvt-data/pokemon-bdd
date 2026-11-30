@@ -9,7 +9,7 @@ Usage : py simu\\simuler.py                         toutes mes listes contre la 
 Résultats : simu/resultats/simulations.json (repris là où il s'était arrêté) et un tableau en fin de passage.
 Aucune donnée personnelle : seules des listes de cartes entrent dans le moteur.
 """
-import argparse, json, re, subprocess, sys, time
+import argparse, json, os, re, subprocess, sys, time
 from datetime import datetime
 from pathlib import Path
 
@@ -17,6 +17,8 @@ SIMU = Path(__file__).resolve().parent
 MOTEUR_DIR = Path(r"D:\Github\deckgym-core")
 MOTEUR = MOTEUR_DIR / "target" / "release" / "deckgym.exe"
 SORTIE = SIMU / "resultats" / "simulations.json"
+TIMEOUT = 900   # secondes max par matchup
+COEURS = max(1, (os.cpu_count() or 2) // 2)   # calcul en parallèle sur la moitié des cœurs
 
 # Méta Limitless C1 (carnet/meta, 27/11) : nom français et part des tournois en %
 META = {
@@ -72,6 +74,24 @@ LIBRE = {
 }
 
 
+# Méta automatique (simu/meta_auto.json, écrit chaque lundi par maj_decks_meta.py) : remplace les valeurs ci-dessus
+_auto = SIMU / "meta_auto.json"
+if _auto.exists():
+    try:
+        _d = json.loads(_auto.read_text(encoding="utf-8"))["decks"]
+        META = {k: (v[0], v[1]) for k, v in _d.items()}
+        WR_LIMITLESS = {k: v[2] for k, v in _d.items() if v[2] is not None}
+    except Exception as _e:
+        print("meta_auto.json illisible, méta de secours :", _e)
+
+
+def modifie_depuis(f, le):
+    """Vrai si la liste f a été modifiée après la simulation (le, ISO) : il faut la resimuler."""
+    try:
+        return datetime.fromtimestamp(Path(f).stat().st_mtime) > datetime.fromisoformat(le)
+    except Exception:
+        return False
+
 def version_moteur():
     try:
         r = subprocess.run(["git", "-C", str(MOTEUR_DIR), "log", "-1", "--format=%h %cs"],
@@ -83,8 +103,9 @@ def version_moteur():
 
 def simuler(a, b, num, ia):
     """Lance deckgym et lit « Player 0 won: X (P%) » dans sa sortie."""
-    r = subprocess.run([str(MOTEUR), "simulate", str(a), str(b), "--num", str(num), "--players", ia, "-v"],
-                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+    r = subprocess.run([str(MOTEUR), "simulate", str(a), str(b), "--num", str(num), "--players", ia, "-v", "-p", "-j", str(COEURS)],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace",
+                       timeout=TIMEOUT)   # une partie qui tourne en boucle ne bloque plus tout
     texte = r.stdout + r.stderr
     def lire(qui):
         m = re.search(qui + r" won: ([\d,]+)", texte)
@@ -129,7 +150,8 @@ def main():
             cle = f"{m.stem}|{o.stem}"
             fait += 1
             deja = res["matchups"].get(cle)
-            if deja and not a.refaire and deja.get("n", 0) >= a.num and deja.get("ia") == a.ia:
+            if deja and not a.refaire and deja.get("n", 0) >= a.num and deja.get("ia") == a.ia \
+                    and not (modifie_depuis(m, deja.get("le", "")) or modifie_depuis(o, deja.get("le", ""))):
                 continue
             inverse = res["matchups"].get(f"{o.stem}|{m.stem}")
             if m.parent.name == "meta" and (m.stem == o.stem or (inverse and inverse.get("ia") == a.ia

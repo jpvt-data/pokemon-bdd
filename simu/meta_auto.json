@@ -1,0 +1,134 @@
+{
+ "le": "2026-11-30T22:53:24",
+ "source": "Limitless",
+ "du": "2026-11-16",
+ "au": "2026-11-30",
+ "tournois": 42,
+ "decks": {
+  "dracaufeu_entei": [
+   "Méga-Dracaufeu Y-ex / Entei-ex",
+   9.98,
+   46.0
+  ],
+  "hoopa_absol": [
+   "Hoopa-ex / Méga-Absol-ex",
+   7.85,
+   49.4
+  ],
+  "altaria_mentali": [
+   "Méga-Altaria-ex / Mentali",
+   6.23,
+   50.8
+  ],
+  "altaria_amphinobi": [
+   "Méga-Altaria-ex / Amphinobi",
+   5.26,
+   48.7
+  ],
+  "l_magnezone_miraidon_ex": [
+   "Magnézone / Miraidon-ex",
+   4.16,
+   50.7
+  ],
+  "suicune_glaivodo": [
+   "Suicune-ex / Glaivodo",
+   4.04,
+   49.0
+  ],
+  "l_entei_ex_charizard": [
+   "Entei-ex / Dracaufeu",
+   3.01,
+   51.8
+  ],
+  "trioxhydre_absol": [
+   "Trioxhydre / Méga-Absol-ex",
+   2.86,
+   50.6
+  ],
+  "apireine_caratroc": [
+   "Apireine-ex / Caratroc-ex",
+   2.83,
+   51.0
+  ],
+  "l_chien_pao_ex_baxcalibur": [
+   "Baojian-ex / Glaivodo",
+   2.63,
+   41.3
+  ],
+  "hoopa_tenefix": [
+   "Hoopa-ex / Méga-Ténéfix-ex",
+   2.3,
+   53.4
+  ],
+  "lucario_lucario": [
+   "Méga-Lucario-ex / Lucario",
+   2.1,
+   42.5
+  ],
+  "amphinobiex_megaamphinobi": [
+   "Amphinobi-ex / Méga-Amphinobi-ex",
+   1.89,
+   45.3
+  ],
+  "dedenne_wimessir": [
+   "Dedenne-ex / Wimessir-ex",
+   1.86,
+   53.9
+  ],
+  "megaamphinobi_amphinobiex": [
+   "Méga-Amphinobi-ex / Amphinobi-ex",
+   1.8,
+   45.5
+  ],
+  "l_milotic_ex_eevee_ex": [
+   "Milobellus-ex / Évoli-ex",
+   1.56,
+   48.0
+  ],
+  "l_mega_mewtwo_x_ex_mega_diancie_ex": [
+   "Méga-Mewtwo X-ex / Méga-Diancie-ex",
+   1.51,
+   52.2
+  ],
+  "jungko_amphinobi": [
+   "Méga-Jungko-ex / Amphinobi",
+   1.48,
+   40.6
+  ],
+  "noctali_trioxhydre": [
+   "Noctali / Trioxhydre",
+   1.48,
+   41.1
+  ],
+  "giratina_draco": [
+   "Giratina-ex / Draco",
+   1.3,
+   44.7
+  ],
+  "l_lopunny_raboot": [
+   "Lockpin / Lapyro",
+   1.15,
+   37.9
+  ],
+  "elecsprint_iguolta": [
+   "Méga-Élecsprint-ex / Iguolta",
+   1.03,
+   46.6
+  ],
+  "l_mega_skarmory_ex_mantyke": [
+   "Méga-Airmure-ex / Babimanta",
+   0.94,
+   38.5
+  ],
+  "pikachu_pohmarmotte": [
+   "Pikachu-ex / Pohmarmotte",
+   0.92,
+   48.8
+  ],
+  "l_fuecoco_ex_charizard": [
+   "Chochodile-ex / Dracaufeu",
+   0.1,
+   null
+  ]
+ }
+}

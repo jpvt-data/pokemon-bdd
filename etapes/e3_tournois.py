@@ -1,7 +1,7 @@
 """Étape 3 — Méta des tournois (API Limitless) : archétypes, part de la méta, listes, matchups.
 
-Nécessite une clé d'accès Limitless (LIMITLESS_API_KEY dans .env, jamais ailleurs).
-Sans clé, l'étape est ignorée et l'export se fait sans méta des tournois.
+Les tournois et leurs classements sont publics : l'API Limitless répond sans clé (limite de débit plus basse).
+Une clé (LIMITLESS_API_KEY dans .env, jamais ailleurs) relève seulement cette limite ; sans clé, on ralentit les appels.
 Sortie : data/silver/meta_tournois.json
 """
 from collections import Counter, defaultdict
@@ -121,11 +121,12 @@ def _nom_fr(frequences, index, nom_en):
 def executer(cfg):
     lim = cfg["limitless"]
     cle_api = cfg["_env"].get("LIMITLESS_API_KEY", "")
-    if not cle_api:
-        log.info("Tournois : pas de clé Limitless dans .env, étape ignorée")
-        return {"ignoree": True}
     base = lim["base"].rstrip("/")
-    http = Http(delai=lim.get("delai_s", 0.3), entetes={"X-Access-Key": cle_api})   # clé en en-tête, jamais dans l'URL
+    if cle_api:
+        http = Http(delai=lim.get("delai_s", 0.3), entetes={"X-Access-Key": cle_api})   # clé en en-tête, jamais dans l'URL
+    else:
+        log.info("Tournois : sans clé Limitless, accès public (appels ralentis)")
+        http = Http(delai=max(1.0, lim.get("delai_s", 0.3)), entetes={})
     catalogue = lire_json(SILVER / "cartes_fr.json") or {"cartes": []}
     index = IndexCartes(catalogue["cartes"], lim.get("alias_sets"))
 
