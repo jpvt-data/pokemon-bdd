@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-11-30T14:19:00",
- "matchups_faits": 791,
+ "genere_le": "2026-11-30T14:37:02",
+ "matchups_faits": 873,
  "nb_meta": 21,
  "nb_libre": 16,
  "noms_adv": {
@@ -862,6 +862,31 @@
  ],
  "tournoi_meta": [
   {
+   "id": "elecsprint_iguolta",
+   "nom": "Méga-Élecsprint-ex / Iguolta",
+   "meta": 69.2,
+   "meta_n": 13,
+   "libre": null,
+   "libre_n": 0,
+   "brut": 69.5,
+   "contre": {
+    "dracaufeu_entei": 71.2,
+    "suicune_glaivodo": 76.0,
+    "hoopa_absol": 54.4,
+    "noctali_trioxhydre": 60.2,
+    "apireine_caratroc": 68.4,
+    "lucario_lucario": 45.6,
+    "altaria_amphinobi": 79.8,
+    "altaria_mentali": 76.6,
+    "l_magnezone_miraidon_ex": 80.2,
+    "megaamphinobi_amphinobiex": 79.2,
+    "giratina_draco": 82.4,
+    "elecsprint_iguolta": 50.0,
+    "amphinobiex_megaamphinobi": 79.2
+   },
+   "wr_limitless": 50.4
+  },
+  {
    "id": "lucario_lucario",
    "nom": "Méga-Lucario-ex / Lucario",
    "meta": 58.0,
@@ -893,6 +918,39 @@
     "l_fuecoco_ex_charizard": 53.8
    },
    "wr_limitless": 50.3
+  },
+  {
+   "id": "megaamphinobi_amphinobiex",
+   "nom": "Méga-Amphinobi-ex / Amphinobi-ex",
+   "meta": 56.2,
+   "meta_n": 21,
+   "libre": null,
+   "libre_n": 0,
+   "brut": 53.3,
+   "contre": {
+    "dracaufeu_entei": 62.4,
+    "suicune_glaivodo": 51.0,
+    "hoopa_absol": 61.8,
+    "noctali_trioxhydre": 63.8,
+    "apireine_caratroc": 62.0,
+    "lucario_lucario": 52.2,
+    "altaria_amphinobi": 66.6,
+    "altaria_mentali": 67.2,
+    "l_magnezone_miraidon_ex": 35.8,
+    "megaamphinobi_amphinobiex": 50.0,
+    "giratina_draco": 70.4,
+    "elecsprint_iguolta": 20.8,
+    "amphinobiex_megaamphinobi": 50.6,
+    "mewtwo_mew": 50.8,
+    "trioxhydre_absol": 68.8,
+    "jungko_amphinobi": 60.8,
+    "l_mega_mewtwo_x_ex_mega_diancie_ex": 52.8,
+    "megaamphinobi_suicune": 55.0,
+    "pikachu_pohmarmotte": 33.8,
+    "l_mega_skarmory_ex_mantyke": 32.2,
+    "l_fuecoco_ex_charizard": 50.6
+   },
+   "wr_limitless": 44.0
   },
   {
    "id": "suicune_glaivodo",
@@ -994,6 +1052,39 @@
    "wr_limitless": 53.5
   },
   {
+   "id": "l_magnezone_miraidon_ex",
+   "nom": "Magnézone / Miraidon-ex",
+   "meta": 49.0,
+   "meta_n": 21,
+   "libre": null,
+   "libre_n": 0,
+   "brut": 48.9,
+   "contre": {
+    "dracaufeu_entei": 46.2,
+    "suicune_glaivodo": 48.8,
+    "hoopa_absol": 53.8,
+    "noctali_trioxhydre": 38.4,
+    "apireine_caratroc": 68.6,
+    "lucario_lucario": 27.0,
+    "altaria_amphinobi": 49.8,
+    "altaria_mentali": 49.0,
+    "l_magnezone_miraidon_ex": 50.0,
+    "megaamphinobi_amphinobiex": 64.2,
+    "giratina_draco": 71.6,
+    "elecsprint_iguolta": 19.8,
+    "amphinobiex_megaamphinobi": 66.6,
+    "mewtwo_mew": 37.4,
+    "trioxhydre_absol": 50.4,
+    "jungko_amphinobi": 49.4,
+    "l_mega_mewtwo_x_ex_mega_diancie_ex": 36.8,
+    "megaamphinobi_suicune": 62.6,
+    "pikachu_pohmarmotte": 48.8,
+    "l_mega_skarmory_ex_mantyke": 36.6,
+    "l_fuecoco_ex_charizard": 50.6
+   },
+   "wr_limitless": 53.9
+  },
+  {
    "id": "dracaufeu_entei",
    "nom": "Méga-Dracaufeu Y-ex / Entei-ex",
    "meta": 48.2,
@@ -1062,11 +1153,11 @@
   {
    "id": "altaria_mentali",
    "nom": "Méga-Altaria-ex / Mentali",
-   "meta": 44.7,
-   "meta_n": 15,
+   "meta": 45.1,
+   "meta_n": 21,
    "libre": null,
    "libre_n": 0,
-   "brut": 45.0,
+   "brut": 45.6,
    "contre": {
     "dracaufeu_entei": 41.2,
     "suicune_glaivodo": 44.8,
@@ -1082,7 +1173,13 @@
     "elecsprint_iguolta": 23.4,
     "amphinobiex_megaamphinobi": 35.8,
     "mewtwo_mew": 55.0,
-    "trioxhydre_absol": 46.8
+    "trioxhydre_absol": 46.8,
+    "jungko_amphinobi": 55.0,
+    "l_mega_mewtwo_x_ex_mega_diancie_ex": 42.4,
+    "megaamphinobi_suicune": 44.6,
+    "pikachu_pohmarmotte": 58.2,
+    "l_mega_skarmory_ex_mantyke": 34.4,
+    "l_fuecoco_ex_charizard": 47.8
    },
    "wr_limitless": 54.6
   },
@@ -1118,6 +1215,39 @@
     "l_fuecoco_ex_charizard": 23.4
    },
    "wr_limitless": 53.0
+  },
+  {
+   "id": "giratina_draco",
+   "nom": "Giratina-ex / Draco",
+   "meta": 32.1,
+   "meta_n": 21,
+   "libre": null,
+   "libre_n": 0,
+   "brut": 31.7,
+   "contre": {
+    "dracaufeu_entei": 27.2,
+    "suicune_glaivodo": 38.6,
+    "hoopa_absol": 34.4,
+    "noctali_trioxhydre": 20.0,
+    "apireine_caratroc": 46.2,
+    "lucario_lucario": 18.2,
+    "altaria_amphinobi": 32.8,
+    "altaria_mentali": 47.0,
+    "l_magnezone_miraidon_ex": 28.4,
+    "megaamphinobi_amphinobiex": 29.6,
+    "giratina_draco": 50.0,
+    "elecsprint_iguolta": 17.6,
+    "amphinobiex_megaamphinobi": 29.6,
+    "mewtwo_mew": 25.2,
+    "trioxhydre_absol": 43.6,
+    "jungko_amphinobi": 25.8,
+    "l_mega_mewtwo_x_ex_mega_diancie_ex": 28.2,
+    "megaamphinobi_suicune": 33.4,
+    "pikachu_pohmarmotte": 44.0,
+    "l_mega_skarmory_ex_mantyke": 18.0,
+    "l_fuecoco_ex_charizard": 27.6
+   },
+   "wr_limitless": 49.7
   }
  ]
 }
