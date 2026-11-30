@@ -1,16 +1,19 @@
-# Récap simulations — 2026-11-30T00:37:02
+# Récap simulations — 2026-11-30T08:37:02
 
-498 matchups faits. 500 parties par matchup (±4 points).
+623 matchups faits. 500 parties par matchup (±4 points).
 
 ## Mes listes
 
 | Deck | Méta | Libre | Brut | Fait | Limitless |
 |---|---|---|---|---|---|
+| Wimessir · Controle | 71.6 | 70.1 | 69.2 | 21/21 méta · 10/16 libre | — |
 | Chochodile · Choco serena casque | 59.3 | 67.4 | 60.3 | 21/21 méta · 16/16 libre | — |
 | Mysdibule · Evoluroc | 58.1 | 58.2 | 56.6 | 21/21 méta · 16/16 libre | — |
 | Chochodile · Choco serena | 56.5 | 64.1 | 57.3 | 21/21 méta · 16/16 libre | — |
-| Suicune · Ondine | 56.4 | — | 53.0 | 17/21 méta · 0/16 libre | — |
+| Suicune · Ondine | 56.4 | 62.3 | 56.1 | 21/21 méta · 16/16 libre | — |
 | Amphinobi · Deck de base | 56.2 | 59.0 | 54.3 | 21/21 méta · 16/16 libre | — |
+| Suicune · Serena poke ball | 54.3 | 62.6 | 53.8 | 21/21 méta · 16/16 libre | — |
+| Suicune · Serena | 54.1 | 61.1 | 54.0 | 21/21 méta · 16/16 libre | — |
 | Chochodile · Provocation de blue | 53.0 | 59.3 | 53.5 | 21/21 méta · 16/16 libre | — |
 | Chochodile · Entei blue | 52.5 | 59.8 | 52.9 | 21/21 méta · 16/16 libre | — |
 | Chochodile · Chochodile entei | 52.3 | 59.9 | 52.9 | 21/21 méta · 16/16 libre | — |
