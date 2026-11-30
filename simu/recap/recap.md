@@ -1,4 +1,4 @@
-# Récap simulations — 2026-11-30T21:56:12
+# Récap simulations — 2026-11-30T22:37:02
 
 1107 matchups faits. 500 parties par matchup (±4 points).
 
