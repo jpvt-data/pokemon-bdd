@@ -1,6 +1,6 @@
-# Récap simulations — 2026-11-30T14:37:02
+# Récap simulations — 2026-11-30T15:37:02
 
-873 matchups faits. 500 parties par matchup (±4 points).
+1070 matchups faits. 500 parties par matchup (±4 points).
 
 ## Mes listes
 
@@ -28,15 +28,24 @@
 
 | Deck | Méta | Libre | Brut | Fait | Limitless |
 |---|---|---|---|---|---|
-| Méga-Élecsprint-ex / Iguolta | 69.2 | — | 69.5 | 13/21 méta · 0/16 libre | 50.4 |
+| Méga-Élecsprint-ex / Iguolta | 68.3 | — | 66.7 | 21/21 méta · 0/16 libre | 50.4 |
+| Méga-Airmure-ex / Babimanta | 68.0 | — | 67.1 | 21/21 méta · 0/16 libre | 43.5 |
 | Méga-Lucario-ex / Lucario | 58.0 | — | 57.8 | 21/21 méta · 0/16 libre | 50.3 |
+| Chochodile-ex / Dracaufeu | 56.3 | — | 54.3 | 21/21 méta · 0/16 libre | 57.6 |
 | Méga-Amphinobi-ex / Amphinobi-ex | 56.2 | — | 53.3 | 21/21 méta · 0/16 libre | 44.0 |
+| Méga-Mewtwo X-ex / Mew-ex | 54.7 | — | 53.4 | 21/21 méta · 0/16 libre | 48.1 |
+| Amphinobi-ex / Méga-Amphinobi-ex | 54.5 | — | 51.0 | 21/21 méta · 0/16 libre | 48.2 |
+| Méga-Mewtwo X-ex / Méga-Diancie-ex | 52.2 | — | 52.4 | 21/21 méta · 0/16 libre | 50.0 |
+| Méga-Jungko-ex / Amphinobi | 51.7 | — | 49.6 | 21/21 méta · 0/16 libre | 51.1 |
+| Méga-Amphinobi-ex / Suicune-ex | 51.7 | — | 49.2 | 21/21 méta · 0/16 libre | 44.7 |
 | Suicune-ex / Glaivodo | 50.7 | — | 47.0 | 21/21 méta · 0/16 libre | 51.6 |
 | Noctali / Trioxhydre | 49.9 | — | 49.8 | 21/21 méta · 0/16 libre | 46.9 |
 | Méga-Altaria-ex / Amphinobi | 49.4 | — | 47.6 | 21/21 méta · 0/16 libre | 53.5 |
 | Magnézone / Miraidon-ex | 49.0 | — | 48.9 | 21/21 méta · 0/16 libre | 53.9 |
 | Méga-Dracaufeu Y-ex / Entei-ex | 48.2 | — | 47.0 | 21/21 méta · 0/16 libre | 50.6 |
 | Hoopa-ex / Méga-Absol-ex | 48.0 | — | 47.2 | 21/21 méta · 0/16 libre | 53.5 |
+| Trioxhydre / Méga-Absol-ex | 46.2 | — | 46.0 | 21/21 méta · 0/16 libre | 54.6 |
 | Méga-Altaria-ex / Mentali | 45.1 | — | 45.6 | 21/21 méta · 0/16 libre | 54.6 |
 | Apireine-ex / Caratroc-ex | 42.3 | — | 41.3 | 21/21 méta · 0/16 libre | 53.0 |
+| Pikachu-ex / Pohmarmotte | 41.1 | — | 41.2 | 21/21 méta · 0/16 libre | 44.5 |
 | Giratina-ex / Draco | 32.1 | — | 31.7 | 21/21 méta · 0/16 libre | 49.7 |
