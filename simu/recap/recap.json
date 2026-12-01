@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-01T03:37:02",
- "matchups_faits": 1401,
+ "genere_le": "2026-12-01T04:37:02",
+ "matchups_faits": 1427,
  "nb_meta": 25,
  "nb_libre": 16,
  "noms_adv": {
@@ -806,11 +806,11 @@
   {
    "id": "elecsprint_iguolta",
    "nom": "Méga-Élecsprint-ex / Iguolta",
-   "meta": 69.2,
-   "meta_n": 19,
-   "libre": null,
-   "libre_n": 0,
-   "brut": 66.7,
+   "meta": 69.1,
+   "meta_n": 25,
+   "libre": 70.2,
+   "libre_n": 2,
+   "brut": 67.2,
    "contre": {
     "dracaufeu-entei": 71.2,
     "suicune-glaivodo": 76.0,
@@ -832,7 +832,13 @@
     "megaamphinobi-suicune": 82.6,
     "pikachu-pohmarmotte": 74.6,
     "l-mega-skarmory-ex-mantyke": 48.4,
-    "l-fuecoco-ex-charizard": 51.8
+    "l-fuecoco-ex-charizard": 51.8,
+    "l-entei-ex-charizard": 68.4,
+    "l-chien-pao-ex-baxcalibur": 76.2,
+    "hoopa-tenefix": 49.6,
+    "dedenne-wimessir": 75.2,
+    "l-milotic-ex-eevee-ex": 71.2,
+    "l-lopunny-raboot": 72.0
    },
    "wr_limitless": 46.6,
    "deck": "elecsprint-iguolta"
@@ -840,11 +846,11 @@
   {
    "id": "l_mega_skarmory_ex_mantyke",
    "nom": "Méga-Airmure-ex / Babimanta",
-   "meta": 67.5,
-   "meta_n": 19,
-   "libre": null,
-   "libre_n": 0,
-   "brut": 67.1,
+   "meta": 68.2,
+   "meta_n": 25,
+   "libre": 60.3,
+   "libre_n": 2,
+   "brut": 67.8,
    "contre": {
     "dracaufeu-entei": 61.8,
     "suicune-glaivodo": 80.8,
@@ -866,7 +872,13 @@
     "megaamphinobi-suicune": 68.2,
     "pikachu-pohmarmotte": 76.2,
     "l-mega-skarmory-ex-mantyke": 50.0,
-    "l-fuecoco-ex-charizard": 52.4
+    "l-fuecoco-ex-charizard": 52.4,
+    "l-entei-ex-charizard": 64.6,
+    "l-chien-pao-ex-baxcalibur": 92.8,
+    "hoopa-tenefix": 64.2,
+    "dedenne-wimessir": 67.8,
+    "l-milotic-ex-eevee-ex": 75.2,
+    "l-lopunny-raboot": 56.0
    },
    "wr_limitless": 38.5,
    "deck": "l-mega-skarmory-ex-mantyke"
@@ -992,11 +1004,11 @@
   {
    "id": "l_fuecoco_ex_charizard",
    "nom": "Chochodile-ex / Dracaufeu",
-   "meta": 57.1,
-   "meta_n": 19,
-   "libre": null,
-   "libre_n": 0,
-   "brut": 54.3,
+   "meta": 57.4,
+   "meta_n": 25,
+   "libre": 61.1,
+   "libre_n": 2,
+   "brut": 55.2,
    "contre": {
     "dracaufeu-entei": 69.2,
     "suicune-glaivodo": 43.2,
@@ -1018,7 +1030,13 @@
     "megaamphinobi-suicune": 52.2,
     "pikachu-pohmarmotte": 70.4,
     "l-mega-skarmory-ex-mantyke": 47.6,
-    "l-fuecoco-ex-charizard": 50.0
+    "l-fuecoco-ex-charizard": 50.0,
+    "l-entei-ex-charizard": 66.4,
+    "l-chien-pao-ex-baxcalibur": 62.2,
+    "hoopa-tenefix": 44.6,
+    "dedenne-wimessir": 62.6,
+    "l-milotic-ex-eevee-ex": 57.4,
+    "l-lopunny-raboot": 55.8
    },
    "wr_limitless": null,
    "deck": "l-fuecoco-ex-charizard"
@@ -1304,11 +1322,11 @@
   {
    "id": "l_lopunny_raboot",
    "nom": "Lockpin / Lapyro",
-   "meta": 50.5,
-   "meta_n": 23,
+   "meta": 50.6,
+   "meta_n": 25,
    "libre": 48.7,
    "libre_n": 2,
-   "brut": 49.9,
+   "brut": 50.0,
    "contre": {
     "dracaufeu-entei": 53.6,
     "hoopa-absol": 48.4,
@@ -1332,7 +1350,9 @@
     "giratina-draco": 63.0,
     "l-lopunny-raboot": 50.0,
     "elecsprint-iguolta": 28.0,
-    "l-mega-skarmory-ex-mantyke": 44.0
+    "l-mega-skarmory-ex-mantyke": 44.0,
+    "pikachu-pohmarmotte": 57.6,
+    "l-fuecoco-ex-charizard": 44.2
    },
    "wr_limitless": 37.9,
    "deck": "l-lopunny-raboot"
@@ -1618,10 +1638,10 @@
   {
    "id": "pikachu_pohmarmotte",
    "nom": "Pikachu-ex / Pohmarmotte",
-   "meta": 40.4,
-   "meta_n": 19,
-   "libre": null,
-   "libre_n": 0,
+   "meta": 40.2,
+   "meta_n": 25,
+   "libre": 36.5,
+   "libre_n": 2,
    "brut": 41.2,
    "contre": {
     "dracaufeu-entei": 34.4,
@@ -1644,7 +1664,13 @@
     "megaamphinobi-suicune": 63.2,
     "pikachu-pohmarmotte": 50.0,
     "l-mega-skarmory-ex-mantyke": 23.8,
-    "l-fuecoco-ex-charizard": 29.6
+    "l-fuecoco-ex-charizard": 29.6,
+    "l-entei-ex-charizard": 30.6,
+    "l-chien-pao-ex-baxcalibur": 46.6,
+    "hoopa-tenefix": 18.4,
+    "dedenne-wimessir": 44.0,
+    "l-milotic-ex-eevee-ex": 65.4,
+    "l-lopunny-raboot": 42.4
    },
    "wr_limitless": 48.8,
    "deck": "pikachu-pohmarmotte"

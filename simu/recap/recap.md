@@ -1,6 +1,6 @@
-# Récap simulations — 2026-12-01T03:37:02
+# Récap simulations — 2026-12-01T04:37:02
 
-1401 matchups faits. 500 parties par matchup (±4 points).
+1427 matchups faits. 500 parties par matchup (±4 points).
 
 ## Mes listes
 
@@ -25,12 +25,12 @@
 
 | Deck | Méta | Libre | Brut | Fait | Limitless |
 |---|---|---|---|---|---|
-| Méga-Élecsprint-ex / Iguolta | 69.2 | — | 66.7 | 19/25 méta · 0/16 libre | 46.6 |
-| Méga-Airmure-ex / Babimanta | 67.5 | — | 67.1 | 19/25 méta · 0/16 libre | 38.5 |
+| Méga-Élecsprint-ex / Iguolta | 69.1 | 70.2 | 67.2 | 25/25 méta · 2/16 libre | 46.6 |
+| Méga-Airmure-ex / Babimanta | 68.2 | 60.3 | 67.8 | 25/25 méta · 2/16 libre | 38.5 |
 | Méga-Lucario-ex / Lucario | 59.5 | 53.5 | 60.0 | 25/25 méta · 2/16 libre | 42.5 |
 | Hoopa-ex / Méga-Ténéfix-ex | 59.2 | 57.5 | 57.9 | 25/25 méta · 2/16 libre | 53.4 |
 | Méga-Amphinobi-ex / Amphinobi-ex | 57.9 | 62.5 | 54.5 | 25/25 méta · 2/16 libre | 45.5 |
-| Chochodile-ex / Dracaufeu | 57.1 | — | 54.3 | 19/25 méta · 0/16 libre | — |
+| Chochodile-ex / Dracaufeu | 57.4 | 61.1 | 55.2 | 25/25 méta · 2/16 libre | — |
 | Amphinobi-ex / Méga-Amphinobi-ex | 56.3 | 59.0 | 52.1 | 25/25 méta · 2/16 libre | 45.3 |
 | Méga-Mewtwo X-ex / Méga-Diancie-ex | 54.5 | 49.4 | 54.5 | 25/25 méta · 2/16 libre | 52.2 |
 | Méga-Jungko-ex / Amphinobi | 53.8 | 52.0 | 51.9 | 25/25 méta · 2/16 libre | 40.6 |
@@ -38,7 +38,7 @@
 | Noctali / Trioxhydre | 51.9 | 59.6 | 52.2 | 25/25 méta · 2/16 libre | 41.1 |
 | Entei-ex / Dracaufeu | 51.7 | 51.3 | 50.6 | 25/25 méta · 2/16 libre | 51.8 |
 | Hoopa-ex / Méga-Absol-ex | 50.7 | 51.8 | 48.9 | 25/25 méta · 2/16 libre | 49.4 |
-| Lockpin / Lapyro | 50.5 | 48.7 | 49.9 | 23/25 méta · 2/16 libre | 37.9 |
+| Lockpin / Lapyro | 50.6 | 48.7 | 50.0 | 25/25 méta · 2/16 libre | 37.9 |
 | Méga-Altaria-ex / Amphinobi | 50.2 | 50.3 | 49.5 | 25/25 méta · 2/16 libre | 48.7 |
 | Magnézone / Miraidon-ex | 49.7 | 33.9 | 49.2 | 25/25 méta · 2/16 libre | 50.7 |
 | Méga-Dracaufeu Y-ex / Entei-ex | 48.8 | 45.3 | 47.0 | 25/25 méta · 2/16 libre | 46.0 |
@@ -46,7 +46,7 @@
 | Méga-Altaria-ex / Mentali | 46.5 | 50.1 | 47.2 | 25/25 méta · 2/16 libre | 50.8 |
 | Dedenne-ex / Wimessir-ex | 44.2 | 26.0 | 42.4 | 25/25 méta · 2/16 libre | 53.9 |
 | Apireine-ex / Caratroc-ex | 44.0 | 31.6 | 42.6 | 25/25 méta · 2/16 libre | 51.0 |
-| Pikachu-ex / Pohmarmotte | 40.4 | — | 41.2 | 19/25 méta · 0/16 libre | 48.8 |
+| Pikachu-ex / Pohmarmotte | 40.2 | 36.5 | 41.2 | 25/25 méta · 2/16 libre | 48.8 |
 | Milobellus-ex / Évoli-ex | 36.9 | 42.0 | 35.2 | 25/25 méta · 2/16 libre | 48.0 |
 | Giratina-ex / Draco | 34.9 | 29.4 | 34.0 | 25/25 méta · 2/16 libre | 44.7 |
 | Baojian-ex / Glaivodo | 33.8 | 36.2 | 32.8 | 25/25 méta · 2/16 libre | 41.3 |
