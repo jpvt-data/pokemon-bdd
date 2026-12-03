@@ -8,6 +8,7 @@ Liste complète des cartes et caractéristiques (type, stade, PV, retraite) : fl
   4. traduction automatique : réimpressions, espèces Pokémon (PokéAPI), Méga-, -ex, formes régionales, Team Rocket
   5. à défaut, le nom anglais (signalé « en » : à compléter dans config/noms_fr.json)
 Rareté exacte (code C, U, R, RR, AR, SR, SAR, IM, S, SSR, UR, AN) et boosters (en français) : flibustier.
+Textes manquants (attaques, talents, effets) : Poképédia (étape e1b_pokepedia).
 Images : TCGdex en français, sinon TCGdex en anglais (Limitless puis Poképédia en secours, à l'étape images).
 Sortie : data/silver/cartes_fr.json
 """
@@ -17,6 +18,7 @@ import time
 from collections import Counter, defaultdict
 from urllib.parse import quote
 
+from . import e1b_pokepedia
 from .commun import BRONZE, RACINE, SILVER, Http, cle, lire_json, log, nom_fichier, sauver_json, type_energie
 
 CACHE = BRONZE / "tcgdex"
@@ -342,6 +344,10 @@ def executer(cfg, force=False):
             nom, src = trad.traduire(nom_en)
             if src == "en":
                 a_traduire[nom_en] += 1
+        # Correctif : un Pokémon-ex dont le nom français a perdu son « -ex » (ex. B2a-037 « Baojian »)
+        noms_en = (nom_en, (fl or {}).get("name") or "")     # TCGdex anglais oublie parfois le « ex » : flibustier aussi
+        if any(n.lower().endswith(" ex") for n in noms_en) and nom and not nom.lower().endswith("ex"):
+            nom = nom.rstrip() + "-ex"
         # Caractéristiques : détail TCGdex > référence > flibustier > inconnues
         if d and d.get("category"):
             fiche = _fiche_tcgdex(d)
@@ -390,6 +396,8 @@ def executer(cfg, force=False):
                  ", ".join(f"{st[k]} {k}" for k in ("tcgdex", "reference", "manuel", "auto", "en") if st[k]),
                  st["img_fr"], st["img_en"], st["img_aucune"])
 
+    # Textes français manquants (attaques, talents, effets) : Poképédia, pour les cartes que TCGdex n'a pas encore
+    textes = e1b_pokepedia.completer(cartes, extensions, cfg)
     sauver_json(SILVER / "cartes_fr.json", {"extensions": extensions, "cartes": cartes})
     total = Counter(c["src_nom"] for c in cartes)
     log.info("Cartes : %d extensions, %d cartes · noms : %s",
@@ -397,4 +405,5 @@ def executer(cfg, force=False):
     if a_traduire:
         log.warning("  [!!] %d noms restés en anglais, à ajouter dans config/noms_fr.json : %s",
                     len(a_traduire), ", ".join(n for n, _ in a_traduire.most_common(15)))
-    return {"extensions": len(extensions), "cartes": len(cartes), "noms": dict(total), "a_traduire": len(a_traduire)}
+    return {"extensions": len(extensions), "cartes": len(cartes), "noms": dict(total), "a_traduire": len(a_traduire),
+            "textes_pokepedia": textes}

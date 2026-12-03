@@ -7,6 +7,7 @@ from pathlib import Path
 from simuler import META, LIBRE, WR_LIMITLESS, SORTIE, SIMU
 
 RECAP = SIMU / "recap"
+IDS = SIMU / "ids_carnet.json"   # lien fichier -> liste et deck du carnet
 
 
 def joli(stem):
@@ -32,17 +33,26 @@ def main():
         a, b = k.split("|")
         par_liste.setdefault(a, {})[b] = v["pct"]
 
+    ids = json.loads(IDS.read_text(encoding="utf-8")) if IDS.exists() else {}
+    carnet = lambda s: s.replace("_", "-")   # id carnet d'un deck méta ou libre
     listes, tournoi = [], []
+    actives = {f.stem for f in (SIMU / "decks" / "mes").glob("*.txt")}   # listes rangées dans mes_archive : hors récap
     for a, res in par_liste.items():
+        if a not in META and a not in actives:
+            continue
         m, nm = pondere(res, META)
         l, nl = pondere(res, LIBRE)
         brut = round(sum(res.values()) / len(res), 1)
         ligne = {"id": a, "nom": META.get(a, (joli(a),))[0], "meta": m, "meta_n": nm,
-                 "libre": l, "libre_n": nl, "brut": brut, "contre": res}
+                 "libre": l, "libre_n": nl, "brut": brut,
+                 "contre": {carnet(b): p for b, p in res.items()}}
         if a in META:  # deck de la méta dans le tournoi
             ligne["wr_limitless"] = WR_LIMITLESS.get(a)
+            ligne["deck"] = carnet(a)
             tournoi.append(ligne)
         else:
+            if a in ids:
+                ligne["liste"], ligne["deck"] = ids[a]
             listes.append(ligne)
 
     cle = lambda x: (x["meta"] is None, -(x["meta"] or 0))
@@ -51,7 +61,7 @@ def main():
     out = {"genere_le": datetime.now().isoformat(timespec="seconds"),
            "matchups_faits": len(d.get("matchups", {})),
            "nb_meta": len(META), "nb_libre": len(LIBRE),
-           "noms_adv": {k: v[0] for k, v in {**META, **LIBRE}.items()},
+           "noms_adv": {carnet(k): v[0] for k, v in {**META, **LIBRE}.items()},
            "mes_listes": listes, "tournoi_meta": tournoi}
     RECAP.mkdir(exist_ok=True)
     (RECAP / "recap.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")

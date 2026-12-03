@@ -79,5 +79,17 @@
   },
   "export": {
     "fichier": "data/gold/carnet_import.json"
+  },
+  "textes_pokepedia": {
+    "_aide": "Textes français des cartes que TCGdex n'a pas encore. extensions : code → nom sur Poképédia s'il diffère.",
+    "api": "https://www.pokepedia.fr/api.php",
+    "delai_s": 1.0,
+    "max_par_passage": 2000,
+    "exclure": [
+      "P-A",
+      "P-B",
+      "P-C"
+    ],
+    "extensions": {}
   }
 }

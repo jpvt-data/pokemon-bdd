@@ -70,10 +70,17 @@ def main():
     ap.add_argument("--ia", default="e,e")
     ap.add_argument("--retire", default="", help="ne tester que ces Dresseurs (noms anglais séparés par des virgules)")
     ap.add_argument("--suffixe", default="", help="ajouté au nom du fichier de sortie")
+    ap.add_argument("--contre", default="", help="adversaires imposés : id[:poids] séparés par des virgules (ex. lucario_lucario:1,dracaufeu_entei:2)")
     a = ap.parse_args()
     t0 = time.time()
     energie, base = lire_deck(DECKS / "mes" / f"{a.liste}.txt")
     advs = [k for k, _ in sorted(META.items(), key=lambda x: -x[1][1])[: a.adv]]
+    if a.contre:                                   # adversaires choisis, poids optionnel : id[:poids]
+        advs = []
+        for x in (y.strip() for y in a.contre.split(",") if y.strip()):
+            k, _, w = x.partition(":")
+            advs.append(k)
+            META[k] = ((META.get(k) or (k,))[0], float(w or 1))
     dresseurs = [k for k in base if k[1] in NOMS]
     if a.retire:
         voulus = {x.strip() for x in a.retire.split(",")}
