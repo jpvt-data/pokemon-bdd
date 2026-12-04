@@ -1,6 +1,6 @@
-# Récap simulations — 2026-12-04T14:37:02
+# Récap simulations — 2026-12-04T15:37:02
 
-1427 matchups faits. 500 parties par matchup (±4 points).
+1466 matchups faits. 500 parties par matchup (±4 points).
 
 ## Mes listes
 
@@ -18,6 +18,7 @@
 | Chochodile · Entei blue | 53.3 | 59.9 | 52.9 | 25/25 méta · 16/16 libre | — |
 | Altaria mentali · Top deck | 48.9 | 56.0 | 50.9 | 25/25 méta · 16/16 libre | — |
 | Chochodile · Mega y 2 choco | 45.3 | 54.2 | 46.2 | 25/25 méta · 16/16 libre | — |
+| Charmillon · Serena | 42.4 | 39.5 | 41.3 | 25/25 méta · 16/16 libre | — |
 | Altaria mentali · Rondoudou | 42.0 | 49.4 | 44.0 | 25/25 méta · 16/16 libre | — |
 | Mewtwo mew · Deck de base | 30.5 | 35.1 | 31.2 | 25/25 méta · 16/16 libre | — |
 
