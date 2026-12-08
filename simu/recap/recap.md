@@ -1,6 +1,6 @@
-# Récap simulations — 2026-12-08T08:37:01
+# Récap simulations — 2026-12-08T09:37:01
 
-1545 matchups faits. 500 parties par matchup (±4 points).
+1653 matchups faits. 500 parties par matchup (±4 points).
 
 ## Mes listes
 
@@ -26,22 +26,23 @@
 
 | Deck | Méta | Libre | Brut | Fait | Limitless |
 |---|---|---|---|---|---|
-| Méga-Lucario-ex / Lucario | 59.3 | 53.5 | 60.0 | 19/25 méta · 2/16 libre | 51.1 |
-| Hoopa-ex / Méga-Ténéfix-ex | 58.6 | 57.5 | 57.9 | 19/25 méta · 2/16 libre | 51.5 |
-| Méga-Amphinobi-ex / Amphinobi-ex | 57.8 | 62.5 | 54.5 | 19/25 méta · 2/16 libre | 44.1 |
+| Méga-Lucario-ex / Lucario | 60.1 | 63.5 | 61.5 | 25/25 méta · 3/16 libre | 51.1 |
+| Hoopa-ex / Méga-Ténéfix-ex | 59.7 | 66.1 | 60.2 | 25/25 méta · 3/16 libre | 51.5 |
+| Méga-Amphinobi-ex / Amphinobi-ex | 59.3 | 69.7 | 57.8 | 25/25 méta · 3/16 libre | 44.1 |
+| Amphinobi-ex / Méga-Amphinobi-ex | 57.7 | 67.3 | 55.4 | 25/25 méta · 3/16 libre | 47.4 |
 | Chochodile-ex / Dracaufeu | 57.3 | 61.1 | 55.2 | 19/25 méta · 2/16 libre | — |
-| Amphinobi-ex / Méga-Amphinobi-ex | 56.3 | 59.0 | 52.1 | 19/25 méta · 2/16 libre | 47.4 |
-| Suicune-ex / Glaivodo | 55.0 | 66.0 | 49.9 | 19/25 méta · 2/16 libre | 46.9 |
+| Suicune-ex / Glaivodo | 56.1 | 70.4 | 53.0 | 25/25 méta · 3/16 libre | 46.9 |
 | Méga-Mewtwo X-ex / Méga-Diancie-ex | 54.0 | 49.4 | 54.5 | 19/25 méta · 2/16 libre | 55.1 |
 | Méga-Jungko-ex / Amphinobi | 52.9 | 52.0 | 51.9 | 19/25 méta · 2/16 libre | 41.3 |
 | Noctali / Trioxhydre | 51.9 | 59.6 | 52.2 | 19/25 méta · 2/16 libre | 36.4 |
-| Entei-ex / Dracaufeu | 51.0 | 51.3 | 50.6 | 19/25 méta · 2/16 libre | 49.5 |
-| Hoopa-ex / Méga-Absol-ex | 49.9 | 51.8 | 48.9 | 19/25 méta · 2/16 libre | 46.5 |
-| Magnézone / Miraidon-ex | 49.5 | 33.9 | 49.2 | 19/25 méta · 2/16 libre | 49.2 |
-| Méga-Altaria-ex / Amphinobi | 49.4 | 50.3 | 49.5 | 19/25 méta · 2/16 libre | 50.0 |
-| Méga-Dracaufeu Y-ex / Entei-ex | 49.1 | 55.2 | 48.8 | 23/25 méta · 3/16 libre | 44.1 |
-| Trioxhydre / Méga-Absol-ex | 48.1 | 56.7 | 48.2 | 19/25 méta · 2/16 libre | 49.1 |
-| Méga-Altaria-ex / Mentali | 45.7 | 50.1 | 47.2 | 19/25 méta · 2/16 libre | 49.7 |
-| Dedenne-ex / Wimessir-ex | 42.9 | 26.0 | 42.4 | 19/25 méta · 2/16 libre | 51.0 |
-| Apireine-ex / Caratroc-ex | 42.4 | 31.6 | 42.6 | 19/25 méta · 2/16 libre | 51.5 |
-| Baojian-ex / Glaivodo | 35.4 | 36.2 | 32.8 | 19/25 méta · 2/16 libre | 39.6 |
+| Entei-ex / Dracaufeu | 51.7 | 59.7 | 51.9 | 25/25 méta · 3/16 libre | 49.5 |
+| Hoopa-ex / Méga-Absol-ex | 51.1 | 59.9 | 51.3 | 25/25 méta · 3/16 libre | 46.5 |
+| Magnézone / Miraidon-ex | 50.6 | 46.3 | 51.7 | 25/25 méta · 3/16 libre | 49.2 |
+| Méga-Altaria-ex / Amphinobi | 50.3 | 61.5 | 51.1 | 25/25 méta · 3/16 libre | 50.0 |
+| Méga-Dracaufeu Y-ex / Entei-ex | 49.2 | 55.2 | 49.0 | 25/25 méta · 3/16 libre | 44.1 |
+| Trioxhydre / Méga-Absol-ex | 48.9 | 64.7 | 49.4 | 25/25 méta · 3/16 libre | 49.1 |
+| Méga-Altaria-ex / Mentali | 46.5 | 58.5 | 48.4 | 25/25 méta · 3/16 libre | 49.7 |
+| Dedenne-ex / Wimessir-ex | 43.8 | 33.1 | 44.6 | 25/25 méta · 3/16 libre | 51.0 |
+| Apireine-ex / Caratroc-ex | 43.6 | 47.7 | 44.5 | 25/25 méta · 3/16 libre | 51.5 |
+| Baojian-ex / Glaivodo | 36.7 | 44.0 | 36.3 | 25/25 méta · 3/16 libre | 39.6 |
+| Draco / Méga-Rayquaza-ex | 25.1 | 27.4 | 26.4 | 22/25 méta · 2/16 libre | 49.7 |

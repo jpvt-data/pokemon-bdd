@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-08T08:37:01",
- "matchups_faits": 1545,
+ "genere_le": "2026-12-08T09:37:01",
+ "matchups_faits": 1653,
  "nb_meta": 25,
  "nb_libre": 16,
  "noms_adv": {
@@ -933,11 +933,11 @@
   {
    "id": "lucario_lucario",
    "nom": "Méga-Lucario-ex / Lucario",
-   "meta": 59.3,
-   "meta_n": 19,
-   "libre": 53.5,
-   "libre_n": 2,
-   "brut": 60.0,
+   "meta": 60.1,
+   "meta_n": 25,
+   "libre": 63.5,
+   "libre_n": 3,
+   "brut": 61.5,
    "contre": {
     "dracaufeu-entei": 48.0,
     "suicune-glaivodo": 64.8,
@@ -965,7 +965,13 @@
     "hoopa-tenefix": 60.4,
     "dedenne-wimessir": 82.0,
     "l-milotic-ex-eevee-ex": 70.4,
-    "l-lopunny-raboot": 53.0
+    "l-lopunny-raboot": 53.0,
+    "l-dragonair-mega-rayquaza-ex": 73.8,
+    "l-hydreigon-mega-sableye-ex": 58.4,
+    "l-mega-greninja-ex-greninja": 62.6,
+    "noctaliex-noctali": 83.4,
+    "l-mega-sharpedo-ex-chien-pao-ex": 64.2,
+    "l-entei-ex": 66.4
    },
    "wr_limitless": 51.1,
    "deck": "lucario-lucario"
@@ -973,11 +979,11 @@
   {
    "id": "hoopa_tenefix",
    "nom": "Hoopa-ex / Méga-Ténéfix-ex",
-   "meta": 58.6,
-   "meta_n": 19,
-   "libre": 57.5,
-   "libre_n": 2,
-   "brut": 57.9,
+   "meta": 59.7,
+   "meta_n": 25,
+   "libre": 66.1,
+   "libre_n": 3,
+   "brut": 60.2,
    "contre": {
     "dracaufeu-entei": 59.2,
     "hoopa-absol": 57.0,
@@ -1003,7 +1009,13 @@
     "elecsprint-iguolta": 50.0,
     "l-mega-skarmory-ex-mantyke": 35.2,
     "pikachu-pohmarmotte": 81.0,
-    "l-fuecoco-ex-charizard": 52.4
+    "l-fuecoco-ex-charizard": 52.4,
+    "l-dragonair-mega-rayquaza-ex": 87.6,
+    "l-hydreigon-mega-sableye-ex": 54.4,
+    "l-mega-greninja-ex-greninja": 63.8,
+    "noctaliex-noctali": 83.4,
+    "l-mega-sharpedo-ex-chien-pao-ex": 73.4,
+    "l-entei-ex": 58.2
    },
    "wr_limitless": 51.5,
    "deck": "hoopa-tenefix"
@@ -1011,11 +1023,11 @@
   {
    "id": "megaamphinobi_amphinobiex",
    "nom": "Méga-Amphinobi-ex / Amphinobi-ex",
-   "meta": 57.8,
-   "meta_n": 19,
-   "libre": 62.5,
-   "libre_n": 2,
-   "brut": 54.5,
+   "meta": 59.3,
+   "meta_n": 25,
+   "libre": 69.7,
+   "libre_n": 3,
+   "brut": 57.8,
    "contre": {
     "dracaufeu-entei": 62.4,
     "suicune-glaivodo": 51.0,
@@ -1043,10 +1055,62 @@
     "hoopa-tenefix": 55.6,
     "dedenne-wimessir": 33.2,
     "l-milotic-ex-eevee-ex": 74.6,
-    "l-lopunny-raboot": 65.2
+    "l-lopunny-raboot": 65.2,
+    "l-dragonair-mega-rayquaza-ex": 90.6,
+    "l-hydreigon-mega-sableye-ex": 53.8,
+    "l-mega-greninja-ex-greninja": 80.6,
+    "noctaliex-noctali": 84.0,
+    "l-mega-sharpedo-ex-chien-pao-ex": 78.4,
+    "l-entei-ex": 48.6
    },
    "wr_limitless": 44.1,
    "deck": "megaamphinobi-amphinobiex"
+  },
+  {
+   "id": "amphinobiex_megaamphinobi",
+   "nom": "Amphinobi-ex / Méga-Amphinobi-ex",
+   "meta": 57.7,
+   "meta_n": 25,
+   "libre": 67.3,
+   "libre_n": 3,
+   "brut": 55.4,
+   "contre": {
+    "dracaufeu-entei": 64.6,
+    "suicune-glaivodo": 52.8,
+    "hoopa-absol": 64.4,
+    "noctali-trioxhydre": 58.2,
+    "apireine-caratroc": 55.2,
+    "lucario-lucario": 51.8,
+    "altaria-amphinobi": 55.2,
+    "altaria-mentali": 64.2,
+    "l-magnezone-miraidon-ex": 33.4,
+    "megaamphinobi-amphinobiex": 49.4,
+    "giratina-draco": 70.4,
+    "elecsprint-iguolta": 20.8,
+    "amphinobiex-megaamphinobi": 50.0,
+    "mewtwo-mew": 48.0,
+    "trioxhydre-absol": 63.8,
+    "jungko-amphinobi": 55.0,
+    "l-mega-mewtwo-x-ex-mega-diancie-ex": 54.2,
+    "megaamphinobi-suicune": 50.2,
+    "pikachu-pohmarmotte": 29.8,
+    "l-mega-skarmory-ex-mantyke": 29.0,
+    "l-fuecoco-ex-charizard": 51.2,
+    "l-entei-ex-charizard": 60.6,
+    "l-chien-pao-ex-baxcalibur": 67.0,
+    "hoopa-tenefix": 53.8,
+    "dedenne-wimessir": 25.4,
+    "l-milotic-ex-eevee-ex": 72.0,
+    "l-lopunny-raboot": 57.4,
+    "l-dragonair-mega-rayquaza-ex": 88.4,
+    "l-hydreigon-mega-sableye-ex": 45.8,
+    "l-mega-greninja-ex-greninja": 74.4,
+    "noctaliex-noctali": 83.8,
+    "l-mega-sharpedo-ex-chien-pao-ex": 74.4,
+    "l-entei-ex": 52.4
+   },
+   "wr_limitless": 47.4,
+   "deck": "amphinobiex-megaamphinobi"
   },
   {
    "id": "l_fuecoco_ex_charizard",
@@ -1089,53 +1153,13 @@
    "deck": "l-fuecoco-ex-charizard"
   },
   {
-   "id": "amphinobiex_megaamphinobi",
-   "nom": "Amphinobi-ex / Méga-Amphinobi-ex",
-   "meta": 56.3,
-   "meta_n": 19,
-   "libre": 59.0,
-   "libre_n": 2,
-   "brut": 52.1,
-   "contre": {
-    "dracaufeu-entei": 64.6,
-    "suicune-glaivodo": 52.8,
-    "hoopa-absol": 64.4,
-    "noctali-trioxhydre": 58.2,
-    "apireine-caratroc": 55.2,
-    "lucario-lucario": 51.8,
-    "altaria-amphinobi": 55.2,
-    "altaria-mentali": 64.2,
-    "l-magnezone-miraidon-ex": 33.4,
-    "megaamphinobi-amphinobiex": 49.4,
-    "giratina-draco": 70.4,
-    "elecsprint-iguolta": 20.8,
-    "amphinobiex-megaamphinobi": 50.0,
-    "mewtwo-mew": 48.0,
-    "trioxhydre-absol": 63.8,
-    "jungko-amphinobi": 55.0,
-    "l-mega-mewtwo-x-ex-mega-diancie-ex": 54.2,
-    "megaamphinobi-suicune": 50.2,
-    "pikachu-pohmarmotte": 29.8,
-    "l-mega-skarmory-ex-mantyke": 29.0,
-    "l-fuecoco-ex-charizard": 51.2,
-    "l-entei-ex-charizard": 60.6,
-    "l-chien-pao-ex-baxcalibur": 67.0,
-    "hoopa-tenefix": 53.8,
-    "dedenne-wimessir": 25.4,
-    "l-milotic-ex-eevee-ex": 72.0,
-    "l-lopunny-raboot": 57.4
-   },
-   "wr_limitless": 47.4,
-   "deck": "amphinobiex-megaamphinobi"
-  },
-  {
    "id": "suicune_glaivodo",
    "nom": "Suicune-ex / Glaivodo",
-   "meta": 55.0,
-   "meta_n": 19,
-   "libre": 66.0,
-   "libre_n": 2,
-   "brut": 49.9,
+   "meta": 56.1,
+   "meta_n": 25,
+   "libre": 70.4,
+   "libre_n": 3,
+   "brut": 53.0,
    "contre": {
     "dracaufeu-entei": 66.6,
     "suicune-glaivodo": 50.0,
@@ -1163,7 +1187,13 @@
     "hoopa-tenefix": 41.8,
     "dedenne-wimessir": 65.0,
     "l-milotic-ex-eevee-ex": 63.8,
-    "l-lopunny-raboot": 62.6
+    "l-lopunny-raboot": 62.6,
+    "l-dragonair-mega-rayquaza-ex": 72.4,
+    "l-hydreigon-mega-sableye-ex": 38.6,
+    "l-mega-greninja-ex-greninja": 76.6,
+    "noctaliex-noctali": 79.2,
+    "l-mega-sharpedo-ex-chien-pao-ex": 77.2,
+    "l-entei-ex": 57.6
    },
    "wr_limitless": 46.9,
    "deck": "suicune-glaivodo"
@@ -1291,11 +1321,11 @@
   {
    "id": "l_entei_ex_charizard",
    "nom": "Entei-ex / Dracaufeu",
-   "meta": 51.0,
-   "meta_n": 19,
-   "libre": 51.3,
-   "libre_n": 2,
-   "brut": 50.6,
+   "meta": 51.7,
+   "meta_n": 25,
+   "libre": 59.7,
+   "libre_n": 3,
+   "brut": 51.9,
    "contre": {
     "dracaufeu-entei": 55.8,
     "hoopa-absol": 48.0,
@@ -1321,7 +1351,13 @@
     "elecsprint-iguolta": 31.6,
     "l-mega-skarmory-ex-mantyke": 35.4,
     "pikachu-pohmarmotte": 69.4,
-    "l-fuecoco-ex-charizard": 33.6
+    "l-fuecoco-ex-charizard": 33.6,
+    "l-dragonair-mega-rayquaza-ex": 84.4,
+    "l-hydreigon-mega-sableye-ex": 34.0,
+    "l-mega-greninja-ex-greninja": 49.4,
+    "noctaliex-noctali": 76.6,
+    "l-mega-sharpedo-ex-chien-pao-ex": 38.4,
+    "l-entei-ex": 60.6
    },
    "wr_limitless": 49.5,
    "deck": "l-entei-ex-charizard"
@@ -1329,11 +1365,11 @@
   {
    "id": "hoopa_absol",
    "nom": "Hoopa-ex / Méga-Absol-ex",
-   "meta": 49.9,
-   "meta_n": 19,
-   "libre": 51.8,
-   "libre_n": 2,
-   "brut": 48.9,
+   "meta": 51.1,
+   "meta_n": 25,
+   "libre": 59.9,
+   "libre_n": 3,
+   "brut": 51.3,
    "contre": {
     "dracaufeu-entei": 51.2,
     "suicune-glaivodo": 42.8,
@@ -1361,7 +1397,13 @@
     "hoopa-tenefix": 41.4,
     "dedenne-wimessir": 46.8,
     "l-milotic-ex-eevee-ex": 63.6,
-    "l-lopunny-raboot": 51.6
+    "l-lopunny-raboot": 51.6,
+    "l-dragonair-mega-rayquaza-ex": 84.6,
+    "l-hydreigon-mega-sableye-ex": 45.8,
+    "l-mega-greninja-ex-greninja": 51.8,
+    "noctaliex-noctali": 76.0,
+    "l-mega-sharpedo-ex-chien-pao-ex": 69.6,
+    "l-entei-ex": 44.2
    },
    "wr_limitless": 46.5,
    "deck": "hoopa-absol"
@@ -1369,11 +1411,11 @@
   {
    "id": "l_magnezone_miraidon_ex",
    "nom": "Magnézone / Miraidon-ex",
-   "meta": 49.5,
-   "meta_n": 19,
-   "libre": 33.9,
-   "libre_n": 2,
-   "brut": 49.2,
+   "meta": 50.6,
+   "meta_n": 25,
+   "libre": 46.3,
+   "libre_n": 3,
+   "brut": 51.7,
    "contre": {
     "dracaufeu-entei": 46.2,
     "suicune-glaivodo": 48.8,
@@ -1401,7 +1443,13 @@
     "hoopa-tenefix": 31.8,
     "dedenne-wimessir": 72.6,
     "l-milotic-ex-eevee-ex": 74.8,
-    "l-lopunny-raboot": 29.4
+    "l-lopunny-raboot": 29.4,
+    "l-dragonair-mega-rayquaza-ex": 58.6,
+    "l-hydreigon-mega-sableye-ex": 36.2,
+    "l-mega-greninja-ex-greninja": 60.0,
+    "noctaliex-noctali": 71.2,
+    "l-mega-sharpedo-ex-chien-pao-ex": 79.0,
+    "l-entei-ex": 71.8
    },
    "wr_limitless": 49.2,
    "deck": "l-magnezone-miraidon-ex"
@@ -1409,11 +1457,11 @@
   {
    "id": "altaria_amphinobi",
    "nom": "Méga-Altaria-ex / Amphinobi",
-   "meta": 49.4,
-   "meta_n": 19,
-   "libre": 50.3,
-   "libre_n": 2,
-   "brut": 49.5,
+   "meta": 50.3,
+   "meta_n": 25,
+   "libre": 61.5,
+   "libre_n": 3,
+   "brut": 51.1,
    "contre": {
     "dracaufeu-entei": 50.6,
     "suicune-glaivodo": 55.4,
@@ -1441,7 +1489,13 @@
     "hoopa-tenefix": 40.0,
     "dedenne-wimessir": 45.8,
     "l-milotic-ex-eevee-ex": 63.0,
-    "l-lopunny-raboot": 56.8
+    "l-lopunny-raboot": 56.8,
+    "l-dragonair-mega-rayquaza-ex": 74.8,
+    "l-hydreigon-mega-sableye-ex": 42.6,
+    "l-mega-greninja-ex-greninja": 51.6,
+    "noctaliex-noctali": 84.0,
+    "l-mega-sharpedo-ex-chien-pao-ex": 54.0,
+    "l-entei-ex": 41.8
    },
    "wr_limitless": 50.0,
    "deck": "altaria-amphinobi"
@@ -1449,11 +1503,11 @@
   {
    "id": "dracaufeu_entei",
    "nom": "Méga-Dracaufeu Y-ex / Entei-ex",
-   "meta": 49.1,
-   "meta_n": 23,
+   "meta": 49.2,
+   "meta_n": 25,
    "libre": 55.2,
    "libre_n": 3,
-   "brut": 48.8,
+   "brut": 49.0,
    "contre": {
     "dracaufeu-entei": 50.0,
     "suicune-glaivodo": 33.4,
@@ -1485,7 +1539,9 @@
     "l-dragonair-mega-rayquaza-ex": 82.6,
     "l-hydreigon-mega-sableye-ex": 38.4,
     "l-mega-greninja-ex-greninja": 48.6,
-    "noctaliex-noctali": 75.0
+    "noctaliex-noctali": 75.0,
+    "l-mega-sharpedo-ex-chien-pao-ex": 44.2,
+    "l-entei-ex": 59.8
    },
    "wr_limitless": 44.1,
    "deck": "dracaufeu-entei"
@@ -1493,11 +1549,11 @@
   {
    "id": "trioxhydre_absol",
    "nom": "Trioxhydre / Méga-Absol-ex",
-   "meta": 48.1,
-   "meta_n": 19,
-   "libre": 56.7,
-   "libre_n": 2,
-   "brut": 48.2,
+   "meta": 48.9,
+   "meta_n": 25,
+   "libre": 64.7,
+   "libre_n": 3,
+   "brut": 49.4,
    "contre": {
     "dracaufeu-entei": 51.6,
     "suicune-glaivodo": 46.6,
@@ -1525,7 +1581,13 @@
     "hoopa-tenefix": 23.4,
     "dedenne-wimessir": 69.6,
     "l-milotic-ex-eevee-ex": 58.2,
-    "l-lopunny-raboot": 57.2
+    "l-lopunny-raboot": 57.2,
+    "l-dragonair-mega-rayquaza-ex": 79.4,
+    "l-hydreigon-mega-sableye-ex": 36.6,
+    "l-mega-greninja-ex-greninja": 50.4,
+    "noctaliex-noctali": 80.6,
+    "l-mega-sharpedo-ex-chien-pao-ex": 49.4,
+    "l-entei-ex": 32.4
    },
    "wr_limitless": 49.1,
    "deck": "trioxhydre-absol"
@@ -1533,11 +1595,11 @@
   {
    "id": "altaria_mentali",
    "nom": "Méga-Altaria-ex / Mentali",
-   "meta": 45.7,
-   "meta_n": 19,
-   "libre": 50.1,
-   "libre_n": 2,
-   "brut": 47.2,
+   "meta": 46.5,
+   "meta_n": 25,
+   "libre": 58.5,
+   "libre_n": 3,
+   "brut": 48.4,
    "contre": {
     "dracaufeu-entei": 41.2,
     "suicune-glaivodo": 44.8,
@@ -1565,7 +1627,13 @@
     "hoopa-tenefix": 29.2,
     "dedenne-wimessir": 50.0,
     "l-milotic-ex-eevee-ex": 64.8,
-    "l-lopunny-raboot": 53.0
+    "l-lopunny-raboot": 53.0,
+    "l-dragonair-mega-rayquaza-ex": 65.6,
+    "l-hydreigon-mega-sableye-ex": 33.6,
+    "l-mega-greninja-ex-greninja": 38.6,
+    "noctaliex-noctali": 75.2,
+    "l-mega-sharpedo-ex-chien-pao-ex": 55.0,
+    "l-entei-ex": 55.4
    },
    "wr_limitless": 49.7,
    "deck": "altaria-mentali"
@@ -1573,11 +1641,11 @@
   {
    "id": "dedenne_wimessir",
    "nom": "Dedenne-ex / Wimessir-ex",
-   "meta": 42.9,
-   "meta_n": 19,
-   "libre": 26.0,
-   "libre_n": 2,
-   "brut": 42.4,
+   "meta": 43.8,
+   "meta_n": 25,
+   "libre": 33.1,
+   "libre_n": 3,
+   "brut": 44.6,
    "contre": {
     "dracaufeu-entei": 47.4,
     "hoopa-absol": 52.8,
@@ -1603,7 +1671,13 @@
     "elecsprint-iguolta": 24.8,
     "l-mega-skarmory-ex-mantyke": 32.0,
     "pikachu-pohmarmotte": 56.0,
-    "l-fuecoco-ex-charizard": 37.4
+    "l-fuecoco-ex-charizard": 37.4,
+    "l-dragonair-mega-rayquaza-ex": 44.8,
+    "l-hydreigon-mega-sableye-ex": 27.6,
+    "l-mega-greninja-ex-greninja": 66.2,
+    "noctaliex-noctali": 47.2,
+    "l-mega-sharpedo-ex-chien-pao-ex": 67.6,
+    "l-entei-ex": 70.8
    },
    "wr_limitless": 51.0,
    "deck": "dedenne-wimessir"
@@ -1611,11 +1685,11 @@
   {
    "id": "apireine_caratroc",
    "nom": "Apireine-ex / Caratroc-ex",
-   "meta": 42.4,
-   "meta_n": 19,
-   "libre": 31.6,
-   "libre_n": 2,
-   "brut": 42.6,
+   "meta": 43.6,
+   "meta_n": 25,
+   "libre": 47.7,
+   "libre_n": 3,
+   "brut": 44.5,
    "contre": {
     "dracaufeu-entei": 29.8,
     "suicune-glaivodo": 49.6,
@@ -1643,7 +1717,13 @@
     "hoopa-tenefix": 50.0,
     "dedenne-wimessir": 31.0,
     "l-milotic-ex-eevee-ex": 69.8,
-    "l-lopunny-raboot": 36.8
+    "l-lopunny-raboot": 36.8,
+    "l-dragonair-mega-rayquaza-ex": 81.0,
+    "l-hydreigon-mega-sableye-ex": 39.0,
+    "l-mega-greninja-ex-greninja": 52.6,
+    "noctaliex-noctali": 79.8,
+    "l-mega-sharpedo-ex-chien-pao-ex": 44.0,
+    "l-entei-ex": 22.8
    },
    "wr_limitless": 51.5,
    "deck": "apireine-caratroc"
@@ -1651,11 +1731,11 @@
   {
    "id": "l_chien_pao_ex_baxcalibur",
    "nom": "Baojian-ex / Glaivodo",
-   "meta": 35.4,
-   "meta_n": 19,
-   "libre": 36.2,
-   "libre_n": 2,
-   "brut": 32.8,
+   "meta": 36.7,
+   "meta_n": 25,
+   "libre": 44.0,
+   "libre_n": 3,
+   "brut": 36.3,
    "contre": {
     "dracaufeu-entei": 50.6,
     "hoopa-absol": 24.6,
@@ -1681,10 +1761,51 @@
     "elecsprint-iguolta": 23.8,
     "l-mega-skarmory-ex-mantyke": 7.2,
     "pikachu-pohmarmotte": 53.4,
-    "l-fuecoco-ex-charizard": 37.8
+    "l-fuecoco-ex-charizard": 37.8,
+    "l-dragonair-mega-rayquaza-ex": 46.6,
+    "l-hydreigon-mega-sableye-ex": 29.2,
+    "l-mega-greninja-ex-greninja": 47.6,
+    "noctaliex-noctali": 59.6,
+    "l-mega-sharpedo-ex-chien-pao-ex": 57.6,
+    "l-entei-ex": 66.0
    },
    "wr_limitless": 39.6,
    "deck": "l-chien-pao-ex-baxcalibur"
+  },
+  {
+   "id": "l_dragonair_mega_rayquaza_ex",
+   "nom": "Draco / Méga-Rayquaza-ex",
+   "meta": 25.1,
+   "meta_n": 22,
+   "libre": 27.4,
+   "libre_n": 2,
+   "brut": 26.4,
+   "contre": {
+    "dracaufeu-entei": 17.4,
+    "altaria-mentali": 34.4,
+    "hoopa-absol": 15.4,
+    "l-entei-ex-charizard": 15.6,
+    "suicune-glaivodo": 27.6,
+    "altaria-amphinobi": 25.2,
+    "l-magnezone-miraidon-ex": 41.4,
+    "trioxhydre-absol": 20.6,
+    "dedenne-wimessir": 55.0,
+    "apireine-caratroc": 19.0,
+    "hoopa-tenefix": 11.0,
+    "lucario-lucario": 26.2,
+    "megaamphinobi-amphinobiex": 9.4,
+    "amphinobiex-megaamphinobi": 11.6,
+    "l-chien-pao-ex-baxcalibur": 53.4,
+    "l-dragonair-mega-rayquaza-ex": 50.0,
+    "noctali-trioxhydre": 20.8,
+    "l-hydreigon-mega-sableye-ex": 15.6,
+    "jungko-amphinobi": 22.2,
+    "l-mega-greninja-ex-greninja": 28.6,
+    "l-mega-mewtwo-x-ex-mega-diancie-ex": 21.6,
+    "noctaliex-noctali": 39.2
+   },
+   "wr_limitless": 49.7,
+   "deck": "l-dragonair-mega-rayquaza-ex"
   }
  ]
 }
