@@ -1,6 +1,6 @@
-# Récap simulations — 2026-12-08T14:37:02
+# Récap simulations — 2026-12-08T15:37:02
 
-1805 matchups faits. 500 parties par matchup (±4 points).
+1844 matchups faits. 500 parties par matchup (±4 points).
 
 ## Mes listes
 
@@ -20,6 +20,7 @@
 | Chochodile · Mega y 2 choco | 45.4 | 55.7 | 47.1 | 25/25 méta · 16/16 libre | — |
 | Charmillon · Serena | 42.0 | 40.3 | 42.3 | 25/25 méta · 16/16 libre | — |
 | Altaria mentali · Rondoudou | 41.9 | 50.4 | 44.7 | 25/25 méta · 16/16 libre | — |
+| Giratina · Reference | 35.5 | 39.1 | 36.2 | 25/25 méta · 16/16 libre | — |
 | Mewtwo mew · Deck de base | 31.6 | 36.8 | 32.6 | 25/25 méta · 16/16 libre | — |
 
 ## Tournoi de la méta
