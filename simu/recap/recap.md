@@ -1,27 +1,27 @@
-# Récap simulations — 2026-12-14T14:37:08
+# Récap simulations — 2026-12-14T15:37:02
 
-1845 matchups faits. 500 parties par matchup (±4 points).
+1905 matchups faits. 500 parties par matchup (±4 points).
 
 ## Mes listes
 
 | Deck | Méta | Libre | Brut | Fait | Limitless |
 |---|---|---|---|---|---|
+| Chochodile · Choco serena casque | 61.8 | 69.2 | 62.2 | 25/25 méta · 16/16 libre | — |
 | Wimessir · Controle lippoutou | 61.8 | 61.3 | 58.9 | 21/25 méta · 16/16 libre | — |
-| Chochodile · Choco serena casque | 60.8 | 69.2 | 61.0 | 21/25 méta · 16/16 libre | — |
-| Suicune · Serena poke ball | 58.7 | 63.6 | 56.0 | 21/25 méta · 16/16 libre | — |
-| Amphinobi · Deck de base | 58.3 | 60.2 | 56.6 | 21/25 méta · 16/16 libre | — |
-| Suicune · Serena | 58.1 | 62.5 | 56.7 | 21/25 méta · 16/16 libre | — |
-| Chochodile · Choco serena | 57.6 | 65.8 | 57.9 | 21/25 méta · 16/16 libre | — |
-| Chochodile · Provocation de blue | 54.3 | 61.0 | 53.6 | 21/25 méta · 16/16 libre | — |
-| Mysdibule · Evoluroc | 54.3 | 60.0 | 59.0 | 21/25 méta · 16/16 libre | — |
-| Chochodile · Chochodile entei | 54.2 | 61.6 | 53.7 | 21/25 méta · 16/16 libre | — |
-| Chochodile · Entei blue | 53.7 | 61.5 | 53.6 | 21/25 méta · 16/16 libre | — |
-| Altaria mentali · Top deck | 50.3 | 57.2 | 51.3 | 21/25 méta · 16/16 libre | — |
-| Chochodile · Mega y 2 choco | 44.8 | 55.7 | 47.1 | 21/25 méta · 16/16 libre | — |
-| Altaria mentali · Rondoudou | 42.9 | 50.4 | 45.1 | 22/25 méta · 16/16 libre | — |
-| Charmillon · Serena | 42.0 | 40.3 | 42.3 | 20/25 méta · 16/16 libre | — |
-| Giratina · Reference | 35.7 | 39.1 | 36.2 | 20/25 méta · 16/16 libre | — |
-| Mewtwo mew · Deck de base | 32.7 | 36.8 | 32.6 | 21/25 méta · 16/16 libre | — |
+| Amphinobi · Deck de base | 59.5 | 60.2 | 58.4 | 25/25 méta · 16/16 libre | — |
+| Suicune · Serena poke ball | 59.5 | 63.6 | 57.3 | 25/25 méta · 16/16 libre | — |
+| Suicune · Serena | 58.9 | 62.5 | 57.9 | 25/25 méta · 16/16 libre | — |
+| Chochodile · Choco serena | 58.5 | 65.8 | 59.1 | 25/25 méta · 16/16 libre | — |
+| Mysdibule · Evoluroc | 55.8 | 60.0 | 60.7 | 25/25 méta · 16/16 libre | — |
+| Chochodile · Provocation de blue | 55.2 | 61.0 | 54.8 | 25/25 méta · 16/16 libre | — |
+| Chochodile · Chochodile entei | 54.9 | 61.6 | 54.7 | 24/25 méta · 16/16 libre | — |
+| Chochodile · Entei blue | 54.9 | 61.5 | 55.2 | 25/25 méta · 16/16 libre | — |
+| Altaria mentali · Top deck | 51.2 | 57.2 | 52.5 | 25/25 méta · 16/16 libre | — |
+| Chochodile · Mega y 2 choco | 46.1 | 55.7 | 48.6 | 25/25 méta · 16/16 libre | — |
+| Altaria mentali · Rondoudou | 43.5 | 50.4 | 45.9 | 25/25 méta · 16/16 libre | — |
+| Charmillon · Serena | 43.2 | 40.3 | 43.8 | 25/25 méta · 16/16 libre | — |
+| Giratina · Reference | 36.5 | 39.1 | 37.4 | 25/25 méta · 16/16 libre | — |
+| Mewtwo mew · Deck de base | 33.8 | 36.8 | 34.0 | 25/25 méta · 16/16 libre | — |
 
 ## Tournoi de la méta
 
